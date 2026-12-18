@@ -148,7 +148,7 @@ def score(cases_path, run):
                     edit = case["edit_parameter"]
                     dims[edit] = expected[edit]
                 try:
-                    # Parsed numbers feed our own restricted construction templates.
+                    # Parsed numbers feed my own restricted construction templates.
                     namespace = {}
                     exec(compile(PROFILES[group].program(dims), case_id, "exec"), namespace)
                     cq.exporters.export(namespace["result"], str(path))

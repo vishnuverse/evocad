@@ -1,6 +1,6 @@
 # Evo CAD: text to editable CadQuery parts
 
-A small model writes a CadQuery program for a mechanical part. We change one dimension, build the part again and check the geometry.
+A small model writes a CadQuery program for a mechanical part. I change one dimension, build the part again and check the geometry.
 
 [**Model**](https://huggingface.co/vishnuverse-in/evocad-qwen35-4b-cadquery-lora) · [**Kaggle**](https://www.kaggle.com/models/vishnuversein/evocad-qwen35-4b-cadquery-lora) · [**Dataset**](https://huggingface.co/datasets/vishnuverse-in/evocad-text-to-cadquery) · [**Model card**](MODEL_CARD.md)
 
@@ -50,7 +50,7 @@ The program does these checks:
 
 1. Correct programs pass the benchmark checker, and the checker rejects old edits.
 2. The saved model answers give the saved scores again, stage by stage.
-3. The generator makes our own training rows again, byte for byte.
+3. The generator makes my own training rows again, byte for byte.
 4. The filter script makes the final training file again, byte for byte.
 
 Check 4 starts from saved translations and build results. It does not translate the source again.
@@ -64,19 +64,19 @@ See the quick start in the [model card](MODEL_CARD.md#quick-start-apple-silicon-
 | Path | Content |
 |---|---|
 | `cad-bench/` | Checker, request format, renderer and test cases |
-| `cad-train-data/` | Generator and our own training rows |
+| `cad-train-data/` | Generator and my own training rows |
 | `external-data/` | Source rows, translations and final training file |
 | `scripts/` | Translation, build checks, filters and adapter converter |
 | `results/runs/` | Prompts, raw answers, settings and scores |
 | `cad-plate-pilot/` | Plate builder that the checker imports |
 
-## How we made the model
+## How I made the model
 
 1. A script made 1,080 rows from templates for 9 part designs and checked each build.
-2. We adapted 185 rows from a German dataset (CC BY 4.0) with translation, named dimensions, build checks and text filters.
-3. We uploaded the file to Adaption and processed it with all recipes off.
+2. I adapted 185 rows from a German dataset (CC BY 4.0) with translation, named dimensions, build checks and text filters.
+3. I uploaded the file to Adaption and processed it with all recipes off.
 4. AutoScientist trained a LoRA adapter (rank 32, 10 passes, no added rows).
-5. We tested on a Mac with MLX. Model code ran only in Docker.
+5. I tested on a Mac with MLX. Model code ran only in Docker.
 
 ## Licences
 

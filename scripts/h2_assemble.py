@@ -1,4 +1,4 @@
-"""Filter the built German rows and write one upload file: our 1,080 rows plus the rows that pass every check.
+"""Filter the built German rows and write one upload file: my 1,080 rows plus the rows that pass every check.
     python h2_assemble.py <dataset name> <build folder> [<build folder> ...]      run from the project root, env cad-resize
 Rules are fixed before the first filter run. Strict on purpose: a rejected good row costs less than a wrong row."""
 import ast, collections, csv, hashlib, json, math, random, re, sys

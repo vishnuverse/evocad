@@ -76,9 +76,9 @@ On an Apple M3 Pro, the median time for an answer was 9 to 11 seconds. The peak 
 | Path | Content | Tested |
 |---|---|---|
 | `mlx/adapters.safetensors` | MLX adapter | Yes. All results use it. |
-| `adapter_model.safetensors` | PEFT adapter from the training platform | No. We did not test PyTorch and PEFT. |
+| `adapter_model.safetensors` | PEFT adapter from the training platform | No. I did not test PyTorch and PEFT. |
 
-In each `adapter_config.json`, we changed only the base model name.
+In each `adapter_config.json`, I changed only the base model name.
 
 | File | SHA-256 |
 |---|---|
@@ -90,7 +90,7 @@ In each `adapter_config.json`, we changed only the base model name.
 | Item | Value |
 |---|---|
 | Platform | Adaption AutoScientist (Instruction Tuning, "Tiny") |
-| Base model | `Qwen/Qwen3.5-4B` (our tests used revision `851bf6e8`) |
+| Base model | `Qwen/Qwen3.5-4B` (my tests used revision `851bf6e8`) |
 | Method | LoRA, rank 32, alpha 64, dropout 0 |
 | Modules | `q_proj`, `k_proj`, `v_proj`, `o_proj`, `gate_proj`, `up_proj`, `down_proj` |
 | Passes through the data | 10 (220 steps) |
@@ -109,13 +109,13 @@ In each `adapter_config.json`, we changed only the base model name.
 | Own rows | 1,080 | Templates for 9 part designs. All builds passed the checks. |
 | Adapted rows | 185 | [CadQuery-Bauteilbeschreibungen-DE](https://huggingface.co/datasets/mc9901708/CadQuery-Bauteilbeschreibungen-DE) (CC BY 4.0), translated and checked |
 
-An AI model examined 30 adapted rows. **No person reviewed the adapted rows.** We found no test prompt inside a training prompt.
+An AI model examined 30 adapted rows. **No person reviewed the adapted rows.** I found no test prompt inside a training prompt.
 
 ### Data check with Adaption Visualize
 
-We asked how many rows contain each of 8 code strings. [Visualize](https://adaptionlabs.ai/app/chat/visualize/bb330a68-5e84-4b28-87f6-4f1b1ecb924f) (sign-in can be necessary) counted **only the first 1,000 of 1,265 rows**.
+I asked how many rows contain each of 8 code strings. [Visualize](https://adaptionlabs.ai/app/chat/visualize/bb330a68-5e84-4b28-87f6-4f1b1ecb924f) (sign-in can be necessary) counted **only the first 1,000 of 1,265 rows**.
 
-| Code string | Visualize (1,000 rows) | Our count (1,265 rows) |
+| Code string | Visualize (1,000 rows) | My count (1,265 rows) |
 |---|---:|---:|
 | `.box(` | 671 | 851 |
 | `.union(` | 281 | 360 |
@@ -134,11 +134,11 @@ Use the model for research on text-to-CAD with small models, or for a first draf
 - It failed all development cases of 4 designs: block with an end step, bracket with twin holes, flange with a raised hub and shaft with a middle collar.
 - English and millimetres only.
 - In an earlier test with a different setup, the base model filled a fixed JSON format and passed 8 of 10 benchmark and 4 of 10 variant cases. That is not a direct comparison. On new designs, that method did better.
-- We did not compare this model with specialized CAD models.
+- I did not compare this model with specialized CAD models.
 
 ## Licence and credit
 
 - Adapter and code: Apache 2.0.
 - Base model: Qwen3.5 4B, Apache 2.0.
-- Our own training rows: CC BY 4.0.
+- My own training rows: CC BY 4.0.
 - Adapted rows: CC BY 4.0, credit to `mc9901708`.
