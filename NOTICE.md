@@ -1,4 +1,4 @@
-# Sources, licences and open decisions
+# Sources and licences
 
 ## Outside data (credit necessary)
 Parts of `external-data/` are adapted from [CadQuery-Bauteilbeschreibungen-DE](https://huggingface.co/datasets/mc9901708/CadQuery-Bauteilbeschreibungen-DE) by `mc9901708`, revision `07509d62c4499fd6f8293d7c21dd3d8528c8bdf5`, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
