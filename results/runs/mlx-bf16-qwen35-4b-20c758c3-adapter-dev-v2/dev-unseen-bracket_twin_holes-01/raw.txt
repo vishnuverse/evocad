@@ -1,0 +1,16 @@
+import cadquery as cq
+
+foot = 61
+width = 76
+thickness = 6
+height = 55
+hole = 8.5
+inset = 13
+spacing = 14.5
+
+base = cq.Workplane("XY").box(foot, width, thickness, centered=False)
+upright = cq.Workplane("XY").box(thickness, width, height, centered=False)
+stock = base.union(upright)
+
+plane = cq.Workplane("YZ", origin=(0, width / 2, height - spacing))
+result = stock.cut(plane.circle(hole / 2))

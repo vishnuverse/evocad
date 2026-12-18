@@ -1,0 +1,131 @@
+{
+  "case_sha256": "7a0a165cb003fe436bb923f67e6a202409e7b9129ed24818136845d47187d363",
+  "cases": 10,
+  "original_pass": 1,
+  "all_stages_pass": 1,
+  "stages_pass": 3,
+  "results": {
+    "plate_slot_pair-01": {
+      "original": [
+        "material_volume",
+        "feature_probes:16/32"
+      ],
+      "edit-01": [
+        "material_volume",
+        "feature_probes:16/32"
+      ],
+      "edit-02": [
+        "material_volume",
+        "feature_probes:16/32"
+      ]
+    },
+    "plate_slot_pair-02": {
+      "original": [
+        "material_volume",
+        "feature_probes:16/32"
+      ],
+      "edit-01": [
+        "material_volume",
+        "feature_probes:16/32"
+      ],
+      "edit-02": [
+        "material_volume",
+        "feature_probes:16/32"
+      ]
+    },
+    "bracket_foot_holes-01": {
+      "original": [
+        "material_volume",
+        "feature_probes:30/57"
+      ],
+      "edit-01": [
+        "material_volume",
+        "feature_probes:30/57"
+      ],
+      "edit-02": [
+        "material_volume",
+        "feature_probes:30/57"
+      ]
+    },
+    "bracket_foot_holes-02": {
+      "original": [
+        "material_volume",
+        "feature_probes:30/57"
+      ],
+      "edit-01": [
+        "material_volume",
+        "feature_probes:30/57"
+      ],
+      "edit-02": [
+        "material_volume",
+        "feature_probes:30/57"
+      ]
+    },
+    "flange_seal_groove-01": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "flange_seal_groove-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "shaft_through_bore-01": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "shaft_through_bore-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "block_through_window-01": {
+      "original": [
+        "material_volume",
+        "feature_probes:8/16"
+      ],
+      "edit-01": [
+        "material_volume",
+        "feature_probes:8/16"
+      ],
+      "edit-02": [
+        "material_volume",
+        "feature_probes:8/16"
+      ]
+    },
+    "block_through_window-02": {
+      "original": [
+        "material_volume",
+        "feature_probes:8/16"
+      ],
+      "edit-01": [
+        "material_volume",
+        "feature_probes:8/16"
+      ],
+      "edit-02": [
+        "material_volume",
+        "feature_probes:8/16"
+      ]
+    }
+  }
+}

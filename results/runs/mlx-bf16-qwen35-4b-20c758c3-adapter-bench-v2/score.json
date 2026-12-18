@@ -1,0 +1,87 @@
+{
+  "case_sha256": "0345c038f7baef08121192f7ca2ffaca532032cabc72eeec62788dad3c269515",
+  "cases": 10,
+  "original_pass": 10,
+  "all_stages_pass": 10,
+  "stages_pass": 30,
+  "stale_edits_rejected": null,
+  "by_family": {
+    "plate": {
+      "cases": 2,
+      "original_pass": 2,
+      "all_stages_pass": 2
+    },
+    "bracket": {
+      "cases": 2,
+      "original_pass": 2,
+      "all_stages_pass": 2
+    },
+    "flange": {
+      "cases": 2,
+      "original_pass": 2,
+      "all_stages_pass": 2
+    },
+    "shaft": {
+      "cases": 2,
+      "original_pass": 2,
+      "all_stages_pass": 2
+    },
+    "block": {
+      "cases": 2,
+      "original_pass": 2,
+      "all_stages_pass": 2
+    }
+  },
+  "results": {
+    "plate-01": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "plate-02": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "bracket-01": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "bracket-02": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "flange-01": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "flange-02": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "shaft-01": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "shaft-02": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "block-01": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    },
+    "block-02": {
+      "original": [],
+      "edit-01": [],
+      "edit-02": []
+    }
+  }
+}

@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 119
+width = 65
+height = 24
+recess_x = 17
+recess_y = 8
+depth = 8.5
+
+stock = cq.Workplane("XY").box(length, width, height, centered=False)
+recess = cq.Workplane("XY", origin=(length / 2, width / 2, height - depth))
+recess = recess.rect(recess_x, recess_y).extrude(depth)
+result = stock.cut(recess)

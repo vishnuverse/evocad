@@ -1,0 +1,437 @@
+import cadquery as cq
+
+outer = 100.0
+thickness = 6.0
+bore = 32.0
+bolt_dia = 3.5
+bolt_rim = 17.5
+bolt_count = 6
+
+result = cq.Workplane("XY")
+result.moveTo(outer/2, 0)
+result.circle(outer)
+result.moveTo(outer/2, 0).circle(bore)
+result.moveTo(outer/2, 0).circle(bolt_dia)
+
+for i in range(bolt_count):
+    angle = 2 * cq.math.pi * i / bolt_count
+    x = outer/2 + bolt_rim * cq.math.cos(angle)
+    y = bolt_rim * cq.math.sin(angle)
+    result.moveTo(x, y).circle(bolt_dia)
+
+result = result.val()
+result = result.faces(">Z").workplane().extrude(-thickness)
+result = result.faces(">Z").workplane().circle(bore).extrude(-thickness)
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(outer/2 + bolt_rim).extrude(-thickness)
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().circle(bolt_dia).extrude(-thickness)
+
+result = result.val()
+result = result.faces(">Z").workplane().

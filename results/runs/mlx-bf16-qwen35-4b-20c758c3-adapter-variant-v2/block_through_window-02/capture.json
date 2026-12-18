@@ -1,0 +1,10 @@
+{
+  "case_id": "block_through_window-02",
+  "wall_seconds": 6.797,
+  "first_token_seconds": 0.618,
+  "peak_mlx_bytes": 9151283636,
+  "prompt_tokens": 231,
+  "generation_tokens": 89,
+  "finish_reason": "stop",
+  "inference_error": null
+}

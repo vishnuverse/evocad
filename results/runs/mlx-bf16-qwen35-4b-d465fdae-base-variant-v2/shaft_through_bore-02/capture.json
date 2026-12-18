@@ -1,0 +1,10 @@
+{
+  "case_id": "shaft_through_bore-02",
+  "wall_seconds": 283.237,
+  "first_token_seconds": 0.57,
+  "peak_mlx_bytes": 8770847140,
+  "prompt_tokens": 234,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

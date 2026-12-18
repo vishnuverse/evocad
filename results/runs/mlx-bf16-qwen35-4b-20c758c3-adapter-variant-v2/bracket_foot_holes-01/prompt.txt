@@ -1,0 +1,15 @@
+<|im_start|>user
+Produce an L bracket with a 77 mm X by 48 mm Y foot from the origin and an upright at X=0 reaching Z=64 mm. Both legs have thickness 7 mm and occupy positive axes. The upright is unperforated. Drill two vertical through-holes of diameter 10 mm in the foot, 12 mm from its far X edge, at one quarter and three quarters of its Y width.
+
+Return one complete Python program using CadQuery. Declare `foot` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-unseen-block_end_step-02",
+  "wall_seconds": 270.375,
+  "first_token_seconds": 0.562,
+  "peak_mlx_bytes": 8767685194,
+  "prompt_tokens": 254,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

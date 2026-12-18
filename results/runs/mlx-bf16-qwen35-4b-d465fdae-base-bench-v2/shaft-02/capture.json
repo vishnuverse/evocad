@@ -1,0 +1,10 @@
+{
+  "case_id": "shaft-02",
+  "wall_seconds": 281.119,
+  "first_token_seconds": 0.562,
+  "peak_mlx_bytes": 8766636436,
+  "prompt_tokens": 231,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

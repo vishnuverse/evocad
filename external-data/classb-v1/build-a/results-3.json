@@ -1,0 +1,801 @@
+[
+ {
+  "uid": "B_hard_3168",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 74.0\nwidth = 59.5\nheight = 37.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-19.5, 0), (19.5, 0)]).hole(7.5).faces('>Z').workplane().slot2D(33.5, 8.5, 0).cutThruAll().faces('>Z').workplane().rarray(25.5, 31.5, 2, 2).hole(5.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(74.0,59.5,37.5).faces(\">Z\").workplane().pushPoints([(-19.5,0),(19.5,0)]).hole(7.5).faces(\">Z\").workplane().slot2D(33.5,8.5,0).cutThruAll().faces(\">Z\").workplane().rarray(25.5,31.5,2,2).hole(5.5)",
+  "german": "Grundplatte 74 × 59,5 mm, 37,5 mm hoch; auf der Oberseite auf der horizontalen Mittellinie zentriert ein Paar Durchgangsbohrungen Ø 7,5 mm mit 39 mm Mitte-zu-Mitte-Abstand, deren Paarmittelpunkt in der Mitte der bearbeiteten Grundfläche liegt; auf der Oberseite ein zentrisches horizontales Langloch mit 33,5 mm Ende-zu-Ende-Maß und 8,5 mm Breite; auf der Oberseite ein um die Mitte der bearbeiteten Grundfläche zentriertes 2×2-Raster aus vier Durchgangsbohrungen Ø 5,5 mm mit 31 mm horizontalem Außenmaß über die Lochkonturen und 31,5 mm vertikalem Mittelpunktabstand.",
+  "translation": "Base plate 74 × 59.5 mm, 37.5 mm high; on the top side on the horizontal centerline centered a pair of through holes Ø 7.5 mm with 39 mm center-to-center distance, whose pair center point is in the center of the machined base area; on the top side a centered horizontal slot with 33.5 mm end-to-end dimension and 8.5 mm width; on the top side a grid centered around the center of the machined base area of four through holes Ø 5.5 mm arranged in a 2×2 pattern with 31 mm horizontal outside dimension over the hole contours and 31.5 mm vertical center distance.",
+  "done_reason": "stop",
+  "prompt": "Base plate 74 × 59.5 mm, 37.5 mm high; on the top side on the horizontal centerline centered a pair of through holes Ø 7.5 mm with 39 mm center-to-center distance, whose pair center point is in the center of the machined base area; on the top side a centered horizontal slot with 33.5 mm end-to-end dimension and 8.5 mm width; on the top side a grid centered around the center of the machined base area of four through holes Ø 5.5 mm arranged in a 2×2 pattern with 31 mm horizontal outside dimension over the hole contours and 31.5 mm vertical center distance.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_hard_4981",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 62.5\nwidth = 46.0\nheight = 34.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-17.0, 0), (17.0, 0)]).hole(5.0).faces('>Z').workplane().slot2D(26.0, 7.5, 0).cutThruAll().faces('>Z').workplane().rarray(25.0, 23.5, 2, 2).hole(5.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(62.5,46.0,34.0).faces(\">Z\").workplane().pushPoints([(-17.0,0),(17.0,0)]).hole(5.0).faces(\">Z\").workplane().slot2D(26.0,7.5,0).cutThruAll().faces(\">Z\").workplane().rarray(25.0,23.5,2,2).hole(5.5)",
+  "german": "Grundplatte 62,5 × 46 mm, 34 mm hoch; auf der Oberseite zwei Durchgangsbohrungen Ø 5 mm als Paar auf der horizontalen Mittellinie, symmetrisch um die Mitte der bearbeiteten Grundfläche mit 34 mm Abstand der Achsen; auf der Oberseite ein horizontales zentrisches durchgehendes Langloch mit 7,5 mm Breite und 26 mm Ende-zu-Ende-Maß; auf der Oberseite ein 2×2-Raster aus vier Durchgangsbohrungen Ø 5,5 mm, dessen Rastermittelpunkt in der Mitte der bearbeiteten Grundfläche liegt, mit 30,5 mm Abstand von äußerer Lochkante zu äußerer Lochkante in X-Richtung und 23,5 mm Teilung Mitte-Mitte in Y-Richtung.",
+  "translation": "Base plate 62.5 × 46 mm, 34 mm high; on the top side two through holes Ø 5 mm as a pair on the horizontal center line, symmetrically around the center of the machined base area with 34 mm distance of the axes; on the top side a horizontal central through slot with 7.5 mm width and 26 mm end-to-end dimension; on the top side a 2×2 grid of four through holes Ø 5.5 mm, whose grid center point is in the center of the machined base area, with 30.5 mm distance from outer hole edge to outer hole edge in X-direction and 23.5 mm pitch center-to-center in Y-direction.",
+  "done_reason": "stop",
+  "prompt": "Base plate 62.5 × 46 mm, 34 mm high; on the top side two through holes Ø 5 mm as a pair on the horizontal center line, symmetrically around the center of the machined base area with 34 mm distance of the axes; on the top side a horizontal central through slot with 7.5 mm width and 26 mm end-to-end dimension; on the top side a 2×2 grid of four through holes Ø 5.5 mm, whose grid center point is in the center of the machined base area, with 30.5 mm distance from outer hole edge to outer hole edge in X-direction and 23.5 mm pitch center-to-center in Y-direction.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1533__LINGVAR_2",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 79.0\nwidth = 54.5\nheight = 8.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-19.8, 0), (19.8, 0)]).slot2D(20.5, 8.5, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").box(79.0,54.5,8.0).faces(\">Z\").workplane().pushPoints([(-19.8,0),(19.8,0)]).slot2D(20.5,8.5,0).cutThruAll()",
+  "german": "Grundplatte: 79 × 54,5 mm, 8 mm hoch. Auf der Oberseite ein Paar Langlochdurchbrüche mit 20,5 mm Gesamtlänge und 8,5 mm Breite, zentrisch um die Mitte der bearbeiteten Grundfläche auf der X-Achse angeordnet. Der Mittelpunktabstand beträgt 39,6 mm; die Langlöcher sind horizontal ausgerichtet. Die gerade Streckenlänge ist 20,5 mm minus 8,5 mm.",
+  "translation": "Base plate: 79 × 54.5 mm, 8 mm high. On the top side a pair of slot openings with 20.5 mm total length and 8.5 mm width, arranged centrically around the center of the machined base area on the X-axis. The center distance is 39.6 mm; the slots are horizontally aligned. The straight line length is 20.5 mm minus 8.5 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate: 79 × 54.5 mm, 8 mm high. On the top side a pair of slot openings with 20.5 mm total length and 8.5 mm width, arranged centrically around the center of the machined base area on the X-axis. The center distance is 39.6 mm; the slots are horizontally aligned. The straight line length is 20.5 mm minus 8.5 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1627__LINGVAR_2",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 91.0\nwidth = 88.0\nheight = 7.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().polarArray(31.5, 0, 360, 7).hole(7.0).faces('>Z').workplane().hole(13.0)\n",
+  "target": "result = cq.Workplane(\"XY\").box(91.0,88.0,7.5).faces(\">Z\").workplane().polarArray(31.5,0,360,7).hole(7.0).faces(\">Z\").workplane().hole(13.0)",
+  "german": "Man fertige eine quaderförmige Grundplatte von 91 mm Breite, 88 mm Tiefe und 7,5 mm Höhe. Auf der Oberseite werden sieben Durchgangsbohrungen Ø 7 mm gleichmäßig auf einem Teilkreis Ø 63 mm um die Mitte verteilt; die erste liegt bei 0° auf der positiven X-Richtung, die weiteren folgen gegen den Uhrzeigersinn über 360°. Des Weiteren ist auf der Oberseite eine zentrische Durchgangsbohrung Ø 13 mm vorzusehen.",
+  "translation": "Make a rectangular base plate with 91 mm width, 88 mm depth, and 7.5 mm height. On the top side, seven through holes Ø 7 mm are evenly distributed on a bolt circle Ø 63 mm around the center; the first hole is at 0° in the positive X direction, the others follow counterclockwise over 360°. Furthermore, a central through hole Ø 13 mm is to be provided on the top side.",
+  "done_reason": "stop",
+  "prompt": "Make a rectangular base plate with 91 mm width, 88 mm depth, and 7.5 mm height. On the top side, seven through holes Ø 7 mm are evenly distributed on a bolt circle Ø 63 mm around the center; the first hole is at 0° in the positive X direction, the others follow counterclockwise over 360°. Furthermore, a central through hole Ø 13 mm is to be provided on the top side.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1632__LINGVAR_3",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 83.5\nwidth = 74.0\nheight = 8.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().polarArray(25.5, 0, 360, 8).hole(5.5).faces('>Z').workplane().hole(14.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(83.5,74.0,8.0).faces(\">Z\").workplane().polarArray(25.5,0,360,8).hole(5.5).faces(\">Z\").workplane().hole(14.5)",
+  "german": "Grundplatte: 83,5 × 74 mm, Höhe 8 mm. Auf der Oberseite acht Durchgangsbohrungen Ø 5,5 gleichmäßig auf einem Teilkreis Ø 51 um die Mitte anordnen; die erste Position ist bei 0° auf +X, die weiteren im Gegenuhrzeigersinn über 360°. Mittig eine Durchgangsbohrung Ø 14,5 vorsehen.",
+  "translation": "Base plate: 83.5 × 74 mm, height 8 mm. On the top side, arrange eight through holes Ø 5.5 evenly on a bolt circle Ø 51 around the center; the first position is at 0° on +X, the others counterclockwise over 360°. Provide a central through hole Ø 14.5.",
+  "done_reason": "stop",
+  "prompt": "Base plate: 83.5 × 74 mm, height 8 mm. On the top side, arrange eight through holes Ø 5.5 evenly on a bolt circle Ø 51 around the center; the first position is at 0° on +X, the others counterclockwise over 360°. Provide a central through hole Ø 14.5.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1861",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 85.5\nwidth = 32.0\nheight = 11.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-26.8, 0)]).hole(12.0).faces('>Z').workplane().pushPoints([(30.0, 0)]).hole(9.75)\n",
+  "target": "result = cq.Workplane(\"XY\").box(85.5,32.0,11.5).faces(\">Z\").workplane().pushPoints([(-26.8,0)]).hole(12.0).faces(\">Z\").workplane().pushPoints([(30.0,0)]).hole(9.75)",
+  "german": "Grundplatte 85,5 × 32 mm, 11,5 mm hoch; auf der Oberseite eine Durchgangsbohrung Ø 12 mm, deren Mittelpunkt auf der horizontalen Mittellinie und im Abstand der Hälfte von 53,6 mm links der Mitte der bearbeiteten Grundfläche liegt; auf der Oberseite eine Durchgangsbohrung Ø 9,75 mm, deren Mittelpunkt auf der horizontalen Mittellinie und im Abstand der Hälfte von 60 mm rechts der Mitte der bearbeiteten Grundfläche liegt.",
+  "translation": "Base plate 85.5 × 32 mm, 11.5 mm high; on the top side a through hole Ø 12 mm, whose center is on the horizontal center line and at half of 53.6 mm left of the center of the machined base area; on the top side a through hole Ø 9.75 mm, whose center is on the horizontal center line and at half of 60 mm right of the center of the machined base area.",
+  "done_reason": "stop",
+  "prompt": "Base plate 85.5 × 32 mm, 11.5 mm high; on the top side a through hole Ø 12 mm, whose center is on the horizontal center line and at half of 53.6 mm left of the center of the machined base area; on the top side a through hole Ø 9.75 mm, whose center is on the horizontal center line and at half of 60 mm right of the center of the machined base area.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1874",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 76.0\nwidth = 25.5\nheight = 8.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-25.2, 0)]).hole(8.75).faces('>Z').workplane().pushPoints([(27.0, 0)]).hole(8.0)\n",
+  "target": "result = cq.Workplane(\"XY\").box(76.0,25.5,8.5).faces(\">Z\").workplane().pushPoints([(-25.2,0)]).hole(8.75).faces(\">Z\").workplane().pushPoints([(27.0,0)]).hole(8.0)",
+  "german": "Grundplatte 76 × 25,5 mm, 8,5 mm hoch; auf der Oberseite eine Durchgangsbohrung Ø 8,75 mm, deren Mittelpunkt auf der horizontalen Mittellinie und links der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 50,4 mm liegt; auf der Oberseite eine Durchgangsbohrung Ø 8 mm, deren Mittelpunkt auf der horizontalen Mittellinie und rechts der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 54 mm liegt.",
+  "translation": "Base plate 76 × 25.5 mm, 8.5 mm high; on the top side a through hole Ø 8.75 mm, whose center is on the horizontal center line and left of the center of the machined base area at a distance of half of 50.4 mm; on the top side a through hole Ø 8 mm, whose center is on the horizontal center line and right of the center of the machined base area at a distance of half of 54 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate 76 × 25.5 mm, 8.5 mm high; on the top side a through hole Ø 8.75 mm, whose center is on the horizontal center line and left of the center of the machined base area at a distance of half of 50.4 mm; on the top side a through hole Ø 8 mm, whose center is on the horizontal center line and right of the center of the machined base area at a distance of half of 54 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1887",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 70.0\nwidth = 30.5\nheight = 9.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-19.8, 0)]).hole(11.25).faces('>Z').workplane().pushPoints([(25.2, 0)]).hole(6.75)\n",
+  "target": "result = cq.Workplane(\"XY\").box(70.0,30.5,9.5).faces(\">Z\").workplane().pushPoints([(-19.8,0)]).hole(11.25).faces(\">Z\").workplane().pushPoints([(25.2,0)]).hole(6.75)",
+  "german": "Grundplatte 70 x 30,5 mm, 9,5 mm hoch; auf der Oberseite auf der horizontalen Mittellinie eine Durchgangsbohrung Ø 11,25 mm links der Mitte im Abstand der Hälfte von 39,6 mm; auf der Oberseite auf der horizontalen Mittellinie eine Durchgangsbohrung Ø 6,75 mm rechts der Mitte im Abstand der Hälfte von 50,4 mm.",
+  "translation": "Base plate 70 x 30.5 mm, 9.5 mm high; on the top side on the horizontal center line a through hole Ø 11.25 mm left of center at a distance of half of 39.6 mm; on the top side on the horizontal center line a through hole Ø 6.75 mm right of center at a distance of half of 50.4 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate 70 x 30.5 mm, 9.5 mm high; on the top side on the horizontal center line a through hole Ø 11.25 mm left of center at a distance of half of 39.6 mm; on the top side on the horizontal center line a through hole Ø 6.75 mm right of center at a distance of half of 50.4 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1897",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 69.0\nwidth = 24.4\nheight = 13.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-19.2, 0)]).hole(15.0).faces('>Z').workplane().pushPoints([(19.2, 0)]).hole(6.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(69.0,24.4,13.0).faces(\">Z\").workplane().pushPoints([(-19.2,0)]).hole(15.0).faces(\">Z\").workplane().pushPoints([(19.2,0)]).hole(6.5)",
+  "german": "Grundplatte 69 × 24,4 mm, 13 mm hoch; auf der Oberseite eine Durchgangsbohrung Ø 15 mm auf der horizontalen Mittellinie links von der Mitte der bearbeiteten Grundfläche, für den Abstand das Bezugsmaß 38,4 mm halbieren; auf der Oberseite eine Durchgangsbohrung Ø 6,5 mm auf der horizontalen Mittellinie rechts von der Mitte der bearbeiteten Grundfläche, der Versatz ergibt sich aus 38,4 mm geteilt durch 2.",
+  "translation": "Base plate 69 × 24.4 mm, 13 mm high; on the top side a through hole Ø 15 mm on the horizontal center line left of the center of the machined base area, for the distance the reference dimension 38.4 mm divided by 2; on the top side a through hole Ø 6.5 mm on the horizontal center line right of the center of the machined base area, the offset results from 38.4 mm divided by 2.",
+  "done_reason": "stop",
+  "prompt": "Base plate 69 × 24.4 mm, 13 mm high; on the top side a through hole Ø 15 mm on the horizontal center line left of the center of the machined base area, for the distance the reference dimension 38.4 mm divided by 2; on the top side a through hole Ø 6.5 mm on the horizontal center line right of the center of the machined base area, the offset results from 38.4 mm divided by 2.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1906",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 66.0\nwidth = 23.6\nheight = 11.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-18.2, 0)]).hole(14.5).faces('>Z').workplane().pushPoints([(18.2, 0)]).hole(6.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(66.0,23.6,11.5).faces(\">Z\").workplane().pushPoints([(-18.2,0)]).hole(14.5).faces(\">Z\").workplane().pushPoints([(18.2,0)]).hole(6.5)",
+  "german": "Grundplatte 66 × 23,6 mm, 11,5 mm hoch; auf der Oberseite eine Durchgangsbohrung Ø 14,5 mm auf der horizontalen Mittellinie (Y = 0) links von der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 36,4 mm; auf der Oberseite eine Durchgangsbohrung Ø 6,5 mm auf der horizontalen Mittellinie (Y = 0) rechts von der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 36,4 mm.",
+  "translation": "Base plate 66 × 23.6 mm, 11.5 mm high; on the top side a through hole Ø 14.5 mm on the horizontal center line (Y = 0) left of the center of the machined base area at a distance of half of 36.4 mm; on the top side a through hole Ø 6.5 mm on the horizontal center line (Y = 0) right of the center of the machined base area at a distance of half of 36.4 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate 66 × 23.6 mm, 11.5 mm high; on the top side a through hole Ø 14.5 mm on the horizontal center line (Y = 0) left of the center of the machined base area at a distance of half of 36.4 mm; on the top side a through hole Ø 6.5 mm on the horizontal center line (Y = 0) right of the center of the machined base area at a distance of half of 36.4 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_1919",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 57.0\nwidth = 29.2\nheight = 13.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-10.2, 0)]).hole(15.5).faces('>Z').workplane().pushPoints([(10.2, 0)]).hole(6.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(57.0,29.2,13.5).faces(\">Z\").workplane().pushPoints([(-10.2,0)]).hole(15.5).faces(\">Z\").workplane().pushPoints([(10.2,0)]).hole(6.5)",
+  "german": "Grundplatte 57 × 29,2 mm, 13,5 mm hoch; auf der Oberseite eine Durchgangsbohrung Ø 15,5 mm auf der horizontalen Mittellinie links von der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 20,4 mm; auf der Oberseite eine Durchgangsbohrung Ø 6,5 mm auf der horizontalen Mittellinie rechts von der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 20,4 mm.",
+  "translation": "Base plate 57 × 29.2 mm, 13.5 mm high; on the top side a through hole Ø 15.5 mm on the horizontal center line left of the center of the machined base area at a distance of half of 20.4 mm; on the top side a through hole Ø 6.5 mm on the horizontal center line right of the center of the machined base area at a distance of half of 20.4 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate 57 × 29.2 mm, 13.5 mm high; on the top side a through hole Ø 15.5 mm on the horizontal center line left of the center of the machined base area at a distance of half of 20.4 mm; on the top side a through hole Ø 6.5 mm on the horizontal center line right of the center of the machined base area at a distance of half of 20.4 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_2055",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 86.5\nwidth = 27.0\nheight = 11.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-29.2, 0)]).hole(14.0).faces('>Z').workplane().pushPoints([(31.2, 0)]).hole(11.0)\n",
+  "target": "result = cq.Workplane(\"XY\").box(86.5,27.0,11.5).faces(\">Z\").workplane().pushPoints([(-29.2,0)]).hole(14.0).faces(\">Z\").workplane().pushPoints([(31.2,0)]).hole(11.0)",
+  "german": "Grundplatte 86,5 × 27 mm, 11,5 mm hoch; auf der Oberseite eine Durchgangsbohrung Ø 14 mm, deren Mittelpunkt auf der horizontalen Mittellinie und auf der linken Seite der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 58,4 mm liegt; auf der Oberseite eine Durchgangsbohrung Ø 11 mm, deren Mittelpunkt auf der horizontalen Mittellinie und auf der rechten Seite der Mitte der bearbeiteten Grundfläche im Abstand der Hälfte von 62,4 mm liegt.",
+  "translation": "Base plate 86.5 × 27 mm, 11.5 mm high; on the top side a through hole Ø 14 mm, whose center is on the horizontal center line and on the left side of the center of the machined base area at a distance of half of 58.4 mm; on the top side a through hole Ø 11 mm, whose center is on the horizontal center line and on the right side of the center of the machined base area at a distance of half of 62.4 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate 86.5 × 27 mm, 11.5 mm high; on the top side a through hole Ø 14 mm, whose center is on the horizontal center line and on the left side of the center of the machined base area at a distance of half of 58.4 mm; on the top side a through hole Ø 11 mm, whose center is on the horizontal center line and on the right side of the center of the machined base area at a distance of half of 62.4 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_2164",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 53.5\nthickness = 53.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(18.5).faces('>Z').workplane().slot2D(45.5, 5.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").circle(26.75).extrude(53.0).faces(\">Z\").workplane().hole(18.5).faces(\">Z\").workplane().slot2D(45.5,5.0,0).cutThruAll()",
+  "german": "Grundkörper ist ein Zylinder mit 53,5 mm Durchmesser und 53 mm Höhe; auf der Oberseite eine zentrische Durchgangsbohrung Ø 18,5 mm; auf der Oberseite einen horizontalen Langlochdurchbruch mit 45,5 mm Gesamtlänge von Rundungsende zu Rundungsende und 5 mm Breite herstellen; der Geradenanteil ergibt sich aus Gesamtlänge minus Breite.",
+  "translation": "The base body is a cylinder with 53.5 mm diameter and 53 mm height; on the top side a central through hole Ø 18.5 mm; on the top side create a horizontal slot breakthrough with 45.5 mm total length from radius end to radius end and 5 mm width; the straight part results from total length minus width.",
+  "done_reason": "stop",
+  "prompt": "The base body is a cylinder with 53.5 mm diameter and 53 mm height; on the top side a central through hole Ø 18.5 mm; on the top side create a horizontal slot breakthrough with 45.5 mm total length from radius end to radius end and 5 mm width; the straight part results from total length minus width.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_2173",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 55.0\nthickness = 46.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(19.0).faces('>Z').workplane().slot2D(46.8, 4.5, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").circle(27.5).extrude(46.5).faces(\">Z\").workplane().hole(19.0).faces(\">Z\").workplane().slot2D(46.8,4.5,0).cutThruAll()",
+  "german": "Grundkörper ist ein Zylinder mit 55 mm Durchmesser und 46,5 mm Höhe; auf der Oberseite eine zentrische Durchgangsbohrung mit 19 mm Durchmesser; auf der Oberseite ein zentrischer durchgehender Langlochdurchbruch, horizontal ausgerichtet, mit 46,8 mm Außenlänge einschließlich Endradien und 4,5 mm Breite, wobei sich die Länge der geraden Strecke aus 46,8 mm minus 4,5 mm ergibt.",
+  "translation": "Base body is a cylinder with 55 mm diameter and 46.5 mm height; on the top side a central through hole with 19 mm diameter; on the top side a central through slot, horizontally aligned, with 46.8 mm outer length including end radii and 4.5 mm width, where the length of the straight section results from 46.8 mm minus 4.5 mm.",
+  "done_reason": "stop",
+  "prompt": "Base body is a cylinder with 55 mm diameter and 46.5 mm height; on the top side a central through hole with 19 mm diameter; on the top side a central through slot, horizontally aligned, with 46.8 mm outer length including end radii and 4.5 mm width, where the length of the straight section results from 46.8 mm minus 4.5 mm.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_2183",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 42.5\nthickness = 54.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(20.0).faces('>Z').workplane().slot2D(36.1, 4.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").circle(21.25).extrude(54.5).faces(\">Z\").workplane().hole(20.0).faces(\">Z\").workplane().slot2D(36.1,4.0,0).cutThruAll()",
+  "german": "Grundkörper ist ein Zylinder mit 42,5 mm Durchmesser und 54,5 mm Höhe; auf der Oberseite eine zentrische Durchgangsbohrung mit 20 mm Durchmesser; auf der Oberseite einen horizontalen zentrischen Langlochdurchbruch mit 36,1 mm Gesamtlänge von Rundungsende zu Rundungsende und 4 mm Breite herstellen, wobei sich der Geradenanteil aus Gesamtlänge minus Breite ergibt.",
+  "translation": "Base body is a cylinder with 42.5 mm diameter and 54.5 mm height; on the top side a central through hole with 20 mm diameter; on the top side create a horizontal central slot through opening with 36.1 mm total length from radius end to radius end and 4 mm width, whereby the straight part results from total length minus width.",
+  "done_reason": "stop",
+  "prompt": "Base body is a cylinder with 42.5 mm diameter and 54.5 mm height; on the top side a central through hole with 20 mm diameter; on the top side create a horizontal central slot through opening with 36.1 mm total length from radius end to radius end and 4 mm width, whereby the straight part results from total length minus width.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_2197",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 46.0\nthickness = 16.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(16.5).faces('>Z').workplane().polarArray(20.0, 0, 360, 2).hole(5.0)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(23.0).extrude(16.5).faces(\">Z\").workplane().hole(16.5).faces(\">Z\").workplane().polarArray(20.0,0,360,2).hole(5.0)",
+  "german": "Zylindrischer Grundkörper Ø 46 mm, 16,5 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 16,5 mm; auf der Oberseite zwei Durchgangsbohrungen Ø 5 mm gleichmäßig auf einem Lochkreis Ø 40 mm um die Mitte der bearbeiteten Grundfläche verteilen, erste Position bei 0° auf +X, weitere gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 46 mm, 16.5 mm high; on the top side a central through hole Ø 16.5 mm; on the top side two through holes Ø 5 mm evenly distributed on a bolt circle Ø 40 mm around the center of the machined base surface, first position at 0° on +X, further ones counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 46 mm, 16.5 mm high; on the top side a central through hole Ø 16.5 mm; on the top side two through holes Ø 5 mm evenly distributed on a bolt circle Ø 40 mm around the center of the machined base surface, first position at 0° on +X, further ones counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_2354",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 66.5\nthickness = 13.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(41.5).faces('>Z').workplane().polarArray(27.0, 0, 360, 4).hole(4.0)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(33.25).extrude(13.0).faces(\">Z\").workplane().hole(41.5).faces(\">Z\").workplane().polarArray(27.0,0,360,4).hole(4.0)",
+  "german": "Zylindrischer Grundkörper Ø 66,5 mm, 13 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 41,5 mm; auf der Oberseite 4 Durchgangsbohrungen Ø 4 mm gleichmäßig auf einem Lochkreis Ø 54 mm um die Mitte der bearbeiteten Grundfläche verteilen, erste Position bei 0° auf +X, weitere gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 66.5 mm, 13 mm high; on the top side a central through hole Ø 41.5 mm; on the top side 4 through holes Ø 4 mm evenly distributed on a bolt circle Ø 54 mm around the center of the machined base surface, first position at 0° on +X, further ones counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 66.5 mm, 13 mm high; on the top side a central through hole Ø 41.5 mm; on the top side 4 through holes Ø 4 mm evenly distributed on a bolt circle Ø 54 mm around the center of the machined base surface, first position at 0° on +X, further ones counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_549",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 41.0\nthickness = 35.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(22.5).faces('>Z').workplane().slot2D(36.9, 4.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").circle(20.5).extrude(35.5).faces(\">Z\").workplane().hole(22.5).faces(\">Z\").workplane().slot2D(36.9,4.0,0).cutThruAll()",
+  "german": "Zylindrischer Grundkörper mit 41 mm Durchmesser und 35,5 mm Höhe; auf der Oberseite eine zentrische Durchgangsbohrung mit 22,5 mm Durchmesser; auf der Oberseite einen zentrischen horizontalen Langlochdurchbruch mit 36,9 mm Gesamtlänge einschließlich beider Rundungen und 4 mm Breite, wobei sich die gerade Strecke zwischen den Rundungen aus Gesamtlänge minus Breite ergibt.",
+  "translation": "Cylindrical base body with 41 mm diameter and 35.5 mm height; on the top side a central through hole with 22.5 mm diameter; on the top side a central horizontal slot through opening with 36.9 mm total length including both radii and 4 mm width, with the straight distance between the radii resulting from total length minus width.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body with 41 mm diameter and 35.5 mm height; on the top side a central through hole with 22.5 mm diameter; on the top side a central horizontal slot through opening with 36.9 mm total length including both radii and 4 mm width, with the straight distance between the radii resulting from total length minus width.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_563",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 49.5\nthickness = 33.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(22.0).faces('>Z').workplane().slot2D(44.6, 4.5, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").circle(24.75).extrude(33.0).faces(\">Z\").workplane().hole(22.0).faces(\">Z\").workplane().slot2D(44.6,4.5,0).cutThruAll()",
+  "german": "Zylindrischer Grundkörper Ø 49,5 mm, 33 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 22 mm; auf der Oberseite einen horizontalen zentrischen Langlochdurchbruch 44,6 × 4,5 mm als Gesamtlänge einschließlich beider Rundungen × Breite, wobei sich die gerade Strecke zwischen den Rundungen aus Gesamtlänge minus Breite ergibt.",
+  "translation": "Cylindrical base body Ø 49.5 mm, 33 mm high; on the top side a central through hole Ø 22 mm; on the top side a horizontal central slot throughbreak 44.6 × 4.5 mm as total length including both radii × width, with the straight distance between the radii resulting from total length minus width.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 49.5 mm, 33 mm high; on the top side a central through hole Ø 22 mm; on the top side a horizontal central slot throughbreak 44.6 × 4.5 mm as total length including both radii × width, with the straight distance between the radii resulting from total length minus width.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_mid_568",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 49.0\nthickness = 41.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(25.0).faces('>Z').workplane().slot2D(44.1, 4.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").circle(24.5).extrude(41.5).faces(\">Z\").workplane().hole(25.0).faces(\">Z\").workplane().slot2D(44.1,4.0,0).cutThruAll()",
+  "german": "Grundkörper ein Zylinder mit 49 mm Durchmesser und 41,5 mm Höhe; auf der Oberseite eine zentrische Durchgangsbohrung mit 25 mm Durchmesser; auf der Oberseite ein zentrisches horizontales durchgehendes Langloch mit 4 mm Breite und 44,1 mm Ende-zu-Ende-Maß, wobei sich die Länge des geraden Mittelteils aus dem Ende-zu-Ende-Maß abzüglich der Breite ergibt.",
+  "translation": "Main body a cylinder with 49 mm diameter and 41.5 mm height; on the top side a central through hole with 25 mm diameter; on the top side a central horizontal through slot with 4 mm width and 44.1 mm end-to-end dimension, whereby the length of the straight middle part results from the end-to-end dimension minus the width.",
+  "done_reason": "stop",
+  "prompt": "Main body a cylinder with 49 mm diameter and 41.5 mm height; on the top side a central through hole with 25 mm diameter; on the top side a central horizontal through slot with 4 mm width and 44.1 mm end-to-end dimension, whereby the length of the straight middle part results from the end-to-end dimension minus the width.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_midhard_4791__LINGVAR_3",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 95.5\nwidth = 79.5\nheight = 8.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().polarArray(27.2, 0, 360, 7).hole(7.0).faces('>Z').workplane().hole(15.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(95.5,79.5,8.0).faces(\">Z\").workplane().polarArray(27.2,0,360,7).hole(7.0).faces(\">Z\").workplane().hole(15.5)",
+  "german": "Eine 95,5 × 79,5 mm große und 8 mm dicke Rechteckplatte fertigen. Auf der Oberseite ein gleichmäßig geteiltes Lochbild mit 7 Durchgangsbohrungen Ø 7 mm auf einem Lochkreis Ø 54,4 mm um die Mitte der bearbeiteten Grundfläche; Beginn 0° auf +X, über 360° gegen den Uhrzeigersinn. Mittig auf der Oberseite eine Durchgangsbohrung Ø 15,5 mm vorsehen.",
+  "translation": "Make a rectangular plate measuring 95.5 × 79.5 mm and 8 mm thick. On the top side, provide an evenly spaced hole pattern with 7 through holes Ø 7 mm on a bolt circle Ø 54.4 mm around the center of the machined base surface; start at 0° on +X, over 360° counterclockwise. Provide a central through hole Ø 15.5 mm on the top side.",
+  "done_reason": "stop",
+  "prompt": "Make a rectangular plate measuring 95.5 × 79.5 mm and 8 mm thick. On the top side, provide an evenly spaced hole pattern with 7 through holes Ø 7 mm on a bolt circle Ø 54.4 mm around the center of the machined base surface; start at 0° on +X, over 360° counterclockwise. Provide a central through hole Ø 15.5 mm on the top side.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_midhard_6520",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 40.5\nthickness = 16.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(26.0).faces('>Z').workplane().polarArray(17.25, 0, 360, 2).hole(4.5)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(20.25).extrude(16.0).faces(\">Z\").workplane().hole(26.0).faces(\">Z\").workplane().polarArray(17.25,0,360,2).hole(4.5)",
+  "german": "Zylindrischer Grundkörper Ø 40,5 mm, 16 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 26 mm; auf der Oberseite 2 Durchgangsbohrungen Ø 4,5 mm gleichmäßig auf einem Lochkreis Ø 34,5 mm um die Mitte der bearbeiteten Grundfläche verteilen, erste Position bei 0° auf +X, weitere gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 40.5 mm, 16 mm high; on the top side a central through hole Ø 26 mm; on the top side 2 through holes Ø 4.5 mm evenly distributed on a bolt circle Ø 34.5 mm around the center of the machined base surface, first position at 0° on +X, further ones counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 40.5 mm, 16 mm high; on the top side a central through hole Ø 26 mm; on the top side 2 through holes Ø 4.5 mm evenly distributed on a bolt circle Ø 34.5 mm around the center of the machined base surface, first position at 0° on +X, further ones counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_midhard_7202",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 66.5\nthickness = 9.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(30.5).faces('>Z').workplane().polarArray(28.25, 0, 360, 4).hole(4.0)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(33.25).extrude(9.0).faces(\">Z\").workplane().hole(30.5).faces(\">Z\").workplane().polarArray(28.25,0,360,4).hole(4.0)",
+  "german": "Zylindrischer Grundkörper Ø 66,5 mm, 9 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 30,5 mm; auf der Oberseite vier Durchgangsbohrungen Ø 4 mm gleichmäßig auf einem Teilkreis Ø 56,5 mm um die Mitte verteilen, erste Position bei 0° auf der positiven X-Achse und die weiteren Positionen gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 66.5 mm, 9 mm high; on the top side a central through hole Ø 30.5 mm; on the top side four through holes Ø 4 mm evenly distributed on a bolt circle Ø 56.5 mm around the center, first position at 0° on the positive X-axis and the further positions counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 66.5 mm, 9 mm high; on the top side a central through hole Ø 30.5 mm; on the top side four through holes Ø 4 mm evenly distributed on a bolt circle Ø 56.5 mm around the center, first position at 0° on the positive X-axis and the further positions counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_midhard_7249",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 60.0\nthickness = 6.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(35.0).faces('>Z').workplane().polarArray(24.5, 0, 360, 4).hole(4.0)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(30.0).extrude(6.0).faces(\">Z\").workplane().hole(35.0).faces(\">Z\").workplane().polarArray(24.5,0,360,4).hole(4.0)",
+  "german": "Zylindrischer Grundkörper Ø 60 mm, 6 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 35 mm; auf der Oberseite vier Durchgangsbohrungen Ø 4 mm gleichmäßig auf einem Teilkreis Ø 49 mm um die Mitte der bearbeiteten Grundfläche verteilt, Startwinkel 0° auf der positiven X-Achse und die weiteren Positionen gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 60 mm, 6 mm high; on the top side a central through hole Ø 35 mm; on the top side four through holes Ø 4 mm evenly distributed on a bolt circle Ø 49 mm around the center of the machined base surface, start angle 0° on the positive X-axis and the further positions counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 60 mm, 6 mm high; on the top side a central through hole Ø 35 mm; on the top side four through holes Ø 4 mm evenly distributed on a bolt circle Ø 49 mm around the center of the machined base surface, start angle 0° on the positive X-axis and the further positions counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_midhard_7286",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 61.0\nthickness = 7.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(28.0).faces('>Z').workplane().polarArray(26.0, 0, 360, 3).hole(3.0)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(30.5).extrude(7.5).faces(\">Z\").workplane().hole(28.0).faces(\">Z\").workplane().polarArray(26.0,0,360,3).hole(3.0)",
+  "german": "Zylindrischer Grundkörper mit 61 mm Durchmesser und 7,5 mm Höhe; auf der Oberseite eine zentrische Durchgangsbohrung mit 28 mm Durchmesser; auf der Oberseite ein gleichmäßig geteiltes Lochbild aus 3 Durchgangsbohrungen mit 3 mm Durchmesser herstellen: Lochkreis mit 52 mm Durchmesser um die Mitte der bearbeiteten Grundfläche, Beginn 0° auf +X, über 360° gegen den Uhrzeigersinn.",
+  "translation": "Cylindrical base body with 61 mm diameter and 7.5 mm height; on the top side a central through hole with 28 mm diameter; on the top side create an evenly divided hole pattern of 3 through holes with 3 mm diameter: bolt circle with 52 mm diameter around the center of the machined base area, start 0° on +X, over 360° counter-clockwise.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body with 61 mm diameter and 7.5 mm height; on the top side a central through hole with 28 mm diameter; on the top side create an evenly divided hole pattern of 3 through holes with 3 mm diameter: bolt circle with 52 mm diameter around the center of the machined base area, start 0° on +X, over 360° counter-clockwise.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ord3f_0_4",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 103.6\nwidth = 52.2\nheight = 18\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().slot2D(26.3, 5.5, 0).cutThruAll().faces('>Z').workplane().pushPoints([(0, -13.5), (0, 13.5)]).hole(7).faces('>Z').workplane().rect(30.4, 21.5).cutBlind(-6)\n",
+  "target": "result = cq.Workplane(\"XY\").box(103.6,52.2,18).faces(\">Z\").workplane().slot2D(26.3,5.5,0).cutThruAll().faces(\">Z\").workplane().pushPoints([(0,-13.5),(0,13.5)]).hole(7).faces(\">Z\").workplane().rect(30.4,21.5).cutBlind(-6)",
+  "german": "Grundplatte 103,6 × 52,2 mm, 18 mm hoch; auf der Oberseite ein zentrischer horizontaler Langlochdurchbruch mit 26,3 mm Gesamtlänge von Rundungsende zu Rundungsende und 5,5 mm Breite (der Geradenanteil ergibt sich aus Gesamtlänge minus Breite); auf der Oberseite zwei Durchgangsbohrungen Ø 7 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der Y-Achse mit 27 mm Mittelpunktabstand; auf der Oberseite eine zentrische rechteckige Tasche 30,4 × 21,5 mm mit verbleibender Bodenstärke 12 mm (die ursprüngliche Materialdicke beträgt 18 mm).",
+  "translation": "Base plate 103.6 × 52.2 mm, 18 mm high; on the top side a central horizontal slot through opening with 26.3 mm total length from radius end to radius end and 5.5 mm width (the straight part results from total length minus width); on the top side two through holes Ø 7 mm as a pair centered around the center of the machined base plate on the Y-axis with 27 mm center distance; on the top side a central rectangular pocket 30.4 × 21.5 mm with remaining floor thickness 12 mm (the original material thickness is 18 mm).",
+  "done_reason": "stop",
+  "prompt": "Base plate 103.6 × 52.2 mm, 18 mm high; on the top side a central horizontal slot through opening with 26.3 mm total length from radius end to radius end and 5.5 mm width (the straight part results from total length minus width); on the top side two through holes Ø 7 mm as a pair centered around the center of the machined base plate on the Y-axis with 27 mm center distance; on the top side a central rectangular pocket 30.4 × 21.5 mm with remaining floor thickness 12 mm (the original material thickness is 18 mm).\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ord3f_0_60",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 115.5\nwidth = 44.1\nheight = 9.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().slot2D(28.2, 5.5, 0).cutThruAll().faces('>Z').workplane().pushPoints([(0, -10.71), (0, 10.71)]).hole(8).faces('>Z').workplane().rect(38.5, 29).cutBlind(-3)\n",
+  "target": "result = cq.Workplane(\"XY\").box(115.5,44.1,9.5).faces(\">Z\").workplane().slot2D(28.2,5.5,0).cutThruAll().faces(\">Z\").workplane().pushPoints([(0,-10.71),(0,10.71)]).hole(8).faces(\">Z\").workplane().rect(38.5,29).cutBlind(-3)",
+  "german": "Grundplatte 115,5 × 44,1 mm, 9,5 mm hoch; auf der Oberseite ein zentrischer horizontaler Langlochdurchbruch mit 28,2 mm Gesamtlänge und 5,5 mm Breite, wobei sich die gerade Strecke zwischen den Rundungen aus Gesamtlänge minus Breite ergibt; auf der Oberseite zwei Durchgangsbohrungen Ø 8 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der Y-Achse mit 21,42 mm Mittelpunktabstand; auf der Oberseite eine zentrische rechteckige Tasche 38,5 × 29 mm, die von der Oberseite aus in den 9,5 mm dicken Grundkörper eingebracht wird und 6,5 mm Restboden stehen lässt.",
+  "translation": "Base plate 115.5 × 44.1 mm, 9.5 mm high; on the top side a central horizontal slot through with 28.2 mm total length and 5.5 mm width, where the straight section between the radii results from total length minus width; on the top side two through holes Ø 8 mm as a pair centered around the center of the machined base area on the Y-axis with 21.42 mm center distance; on the top side a central rectangular pocket 38.5 × 29 mm, introduced from the top into the 9.5 mm thick base body and leaving 6.5 mm remaining floor thickness.",
+  "done_reason": "stop",
+  "prompt": "Base plate 115.5 × 44.1 mm, 9.5 mm high; on the top side a central horizontal slot through with 28.2 mm total length and 5.5 mm width, where the straight section between the radii results from total length minus width; on the top side two through holes Ø 8 mm as a pair centered around the center of the machined base area on the Y-axis with 21.42 mm center distance; on the top side a central rectangular pocket 38.5 × 29 mm, introduced from the top into the 9.5 mm thick base body and leaving 6.5 mm remaining floor thickness.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ord3f_0_84",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 69.2\nwidth = 53.3\nheight = 12\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().slot2D(22.3, 7, 0).cutThruAll().faces('>Z').workplane().rect(37.6, 20.5).cutBlind(-7.25).faces('>Z').workplane().pushPoints([(0, -10.99), (0, 10.99)]).hole(6)\n",
+  "target": "result = cq.Workplane(\"XY\").box(69.2,53.3,12).faces(\">Z\").workplane().slot2D(22.3,7,0).cutThruAll().faces(\">Z\").workplane().rect(37.6,20.5).cutBlind(-7.25).faces(\">Z\").workplane().pushPoints([(0,-10.99),(0,10.99)]).hole(6)",
+  "german": "Grundplatte 69,2 × 53,3 mm, 12 mm hoch; auf der Oberseite ein zentrischer Langlochdurchbruch, horizontal, Breite 7 mm, vollständiges Außenmaß über beide Rundungsenden 22,3 mm (Aussenlaenge = Außenmaß − Breite); auf der Oberseite eine zentrische rechteckige Tasche 37,6 × 20,5 mm, Ausgangsdicke 12 mm, verbleibende Bodenstärke 4,75 mm; auf der Oberseite zwei Durchgangsbohrungen Ø 6 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der Y-Achse mit 21,98 mm Mittelpunktabstand.",
+  "translation": "Base plate 69.2 × 53.3 mm, 12 mm high; on the top side a central horizontal slot, width 7 mm, total outer dimension over both rounded ends 22.3 mm (Aussenlaenge = outer dimension − width); on the top side a central rectangular pocket 37.6 × 20.5 mm, initial thickness 12 mm, remaining floor thickness 4.75 mm; on the top side two through holes Ø 6 mm as a pair centered around the center of the machined base plate on the Y-axis with 21.98 mm center distance.",
+  "done_reason": "stop",
+  "prompt": "Base plate 69.2 × 53.3 mm, 12 mm high; on the top side a central horizontal slot, width 7 mm, total outer dimension over both rounded ends 22.3 mm (Aussenlaenge = outer dimension − width); on the top side a central rectangular pocket 37.6 × 20.5 mm, initial thickness 12 mm, remaining floor thickness 4.75 mm; on the top side two through holes Ø 6 mm as a pair centered around the center of the machined base plate on the Y-axis with 21.98 mm center distance.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ordB3f_0_41",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 110.2\nwidth = 47.8\nheight = 11\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().rect(31.6, 18.6).cutBlind(-3).faces('>Z').workplane().rarray(32.4, 24.5, 2, 2).hole(5).faces('>Z').workplane().center(26.19, 11.7).hole(5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(110.2,47.8,11).faces(\">Z\").workplane().rect(31.6,18.6).cutBlind(-3).faces(\">Z\").workplane().rarray(32.4,24.5,2,2).hole(5).faces(\">Z\").workplane().center(26.19,11.7).hole(5)",
+  "german": "Grundplatte 110,2 × 47,8 mm, 11 mm hoch; auf der Oberseite eine zentrische rechteckige Tasche 31,6 × 18,6 mm mit 8 mm Restboden; auf der Oberseite vier Durchgangsbohrungen Ø 5 mm als um die Mitte der Grundfläche zentriertes 2×2-Raster mit 37,4 mm horizontalem Außenmaß über die Lochkonturen und 24,5 mm vertikalem Mittelpunktabstand; auf der Oberseite eine Durchgangsbohrung Ø 5 mm, deren Mittelpunkt 28,91 mm von der rechten Außenkante und 11,7 mm hinter der Mitte liegt.",
+  "translation": "Base plate 110.2 × 47.8 mm, 11 mm high; on the top side a central rectangular pocket 31.6 × 18.6 mm with 8 mm remaining floor thickness; on the top side four through holes Ø 5 mm arranged as a centered 2×2 grid around the center of the base area with 37.4 mm horizontal outside dimension over the hole contours and 24.5 mm vertical center distance; on the top side a through hole Ø 5 mm, whose center is 28.91 mm from the right outer edge and 11.7 mm behind the center.",
+  "done_reason": "stop",
+  "prompt": "Base plate 110.2 × 47.8 mm, 11 mm high; on the top side a central rectangular pocket 31.6 × 18.6 mm with 8 mm remaining floor thickness; on the top side four through holes Ø 5 mm arranged as a centered 2×2 grid around the center of the base area with 37.4 mm horizontal outside dimension over the hole contours and 24.5 mm vertical center distance; on the top side a through hole Ø 5 mm, whose center is 28.91 mm from the right outer edge and 11.7 mm behind the center.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ordB3f_2_212__MIRROR_XZ",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 91.4\nwidth = 43.3\nheight = 18\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().rect(36, 28.6).cutBlind(-7.25).faces('>Z').workplane().pushPoints([(-19.76, 0), (19.76, 0)]).hole(8).faces('>Z').workplane().center(25.77, -12.95).hole(5.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(91.4,43.3,18).faces(\">Z\").workplane().rect(36,28.6).cutBlind(-7.25).faces(\">Z\").workplane().pushPoints([(-19.76,0),(19.76,0)]).hole(8).faces(\">Z\").workplane().center(25.77,-12.95).hole(5.5)",
+  "german": "Grundplatte 91,4 × 43,3 mm, 18 mm hoch; auf der Oberseite eine zentrische rechteckige Tasche 36 × 28,6 mm von der Oberseite aus in den 18 mm dicken Grundkörper einbringen und 10,75 mm Restboden stehen lassen; auf der Oberseite zwei Durchgangsbohrungen Ø 8 mm auf der horizontalen Mittellinie anordnen, symmetrisch zur Mitte der bearbeiteten Grundfläche mit 39,52 mm Mittelpunktabstand; auf der Oberseite eine Durchgangsbohrung Ø 5,5 mm, deren Mittelpunkt 19,93 mm von der rechten Außenkante nach innen und 12,95 mm vor der Mitte liegt.",
+  "translation": "Base plate 91.4 × 43.3 mm, 18 mm high; on the top side a central rectangular pocket 36 × 28.6 mm is milled from the top into the 18 mm thick base body, leaving 10.75 mm remaining floor thickness; on the top side two through holes Ø 8 mm are arranged on the horizontal center line, symmetric to the center of the machined base area with 39.52 mm center distance; on the top side a through hole Ø 5.5 mm, whose center is 19.93 mm from the right outer edge inward and 12.95 mm in front of the center.",
+  "done_reason": "stop",
+  "prompt": "Base plate 91.4 × 43.3 mm, 18 mm high; on the top side a central rectangular pocket 36 × 28.6 mm is milled from the top into the 18 mm thick base body, leaving 10.75 mm remaining floor thickness; on the top side two through holes Ø 8 mm are arranged on the horizontal center line, symmetric to the center of the machined base area with 39.52 mm center distance; on the top side a through hole Ø 5.5 mm, whose center is 19.93 mm from the right outer edge inward and 12.95 mm in front of the center.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ordB4f_18_1826",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 84.2\nwidth = 56.6\nheight = 15.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-25.05, 0), (25.05, 0)]).hole(7).faces('>Z').workplane().rect(39.9, 19.6).cutBlind(-8).faces('>Z').workplane().pushPoints([(0, -14.03), (0, 14.03)]).hole(7).faces('>Z').workplane().rarray(26.6, 26.3, 2, 2).hole(5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(84.2,56.6,15.5).faces(\">Z\").workplane().pushPoints([(-25.05,0),(25.05,0)]).hole(7).faces(\">Z\").workplane().rect(39.9,19.6).cutBlind(-8).faces(\">Z\").workplane().pushPoints([(0,-14.03),(0,14.03)]).hole(7).faces(\">Z\").workplane().rarray(26.6,26.3,2,2).hole(5)",
+  "german": "Grundplatte 84,2 × 56,6 mm, 15,5 mm hoch; auf der Oberseite zwei Durchgangsbohrungen Ø 7 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der X-Achse mit 50,1 mm Mittelpunktabstand; auf der Oberseite eine zentrische rechteckige Tasche 39,9 × 19,6 mm, nicht durchgehend, in 15,5 mm Material mit 7,5 mm verbleibender Bodenstärke; auf der Oberseite zwei Durchgangsbohrungen Ø 7 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der Y-Achse mit 28,06 mm Mittelpunktabstand; auf der Oberseite vier Durchgangsbohrungen Ø 5 mm in einem um die Mitte der bearbeiteten Grundfläche zentrierten 2×2-Raster, in X von äußerer Lochkante zu äußerer Lochkante 31,6 mm und in Y mit 26,3 mm Mittenabstand.",
+  "translation": "Base plate 84.2 × 56.6 mm, 15.5 mm high; on the top side two through holes Ø 7 mm as a pair centered around the center of the machined base area on the X-axis with 50.1 mm center distance; on the top side a central rectangular pocket 39.9 × 19.6 mm, not through, in 15.5 mm material with 7.5 mm remaining floor thickness; on the top side two through holes Ø 7 mm as a pair centered around the center of the machined base area on the Y-axis with 28.06 mm center distance; on the top side four through holes Ø 5 mm in a 2×2 grid centered around the center of the machined base area, in X from outer hole edge to outer hole edge 31.6 mm and in Y with 26.3 mm center distance.",
+  "done_reason": "stop",
+  "prompt": "Base plate 84.2 × 56.6 mm, 15.5 mm high; on the top side two through holes Ø 7 mm as a pair centered around the center of the machined base area on the X-axis with 50.1 mm center distance; on the top side a central rectangular pocket 39.9 × 19.6 mm, not through, in 15.5 mm material with 7.5 mm remaining floor thickness; on the top side two through holes Ø 7 mm as a pair centered around the center of the machined base area on the Y-axis with 28.06 mm center distance; on the top side four through holes Ø 5 mm in a 2×2 grid centered around the center of the machined base area, in X from outer hole edge to outer hole edge 31.6 mm and in Y with 26.3 mm center distance.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ordB4f_18_1842",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 110.4\nwidth = 58.4\nheight = 9.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().rect(34.8, 22).cutBlind(-8).faces('>Z').workplane().rarray(31.8, 30, 2, 2).hole(6).faces('>Z').workplane().pushPoints([(-19.55, 0), (19.55, 0)]).hole(6.5).faces('>Z').workplane().pushPoints([(0, -14.8), (0, 14.8)]).hole(6.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(110.4,58.4,9.5).faces(\">Z\").workplane().rect(34.8,22).cutBlind(-8).faces(\">Z\").workplane().rarray(31.8,30,2,2).hole(6).faces(\">Z\").workplane().pushPoints([(-19.55,0),(19.55,0)]).hole(6.5).faces(\">Z\").workplane().pushPoints([(0,-14.8),(0,14.8)]).hole(6.5)",
+  "german": "Grundplatte 110,4 × 58,4 mm, 9,5 mm hoch; auf der Oberseite eine zentrische rechteckige Tasche 34,8 × 22 mm, deren Tiefe sich aus 9,5 mm Gesamtdicke abzüglich 1,5 mm Restmaterial ergibt; auf der Oberseite vier Durchgangsbohrungen Ø 6 mm in einem um die Mitte der bearbeiteten Grundfläche zentrierten 2×2-Raster mit 37,8 mm Außenmaß links–rechts und 30 mm Reihenabstand; auf der Oberseite zwei Durchgangsbohrungen Ø 6,5 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der X-Achse mit 39,1 mm Mittelpunktabstand; auf der Oberseite zwei Durchgangsbohrungen Ø 6,5 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der Y-Achse mit 29,6 mm Mittelpunktabstand.",
+  "translation": "Base plate 110.4 × 58.4 mm, 9.5 mm high; on the top side a central rectangular pocket 34.8 × 22 mm, whose depth results from 9.5 mm total thickness minus 1.5 mm remaining material; on the top side four through holes Ø 6 mm in a 2×2 grid centered on the center of the machined base area with 37.8 mm outside dimension left–right and 30 mm row spacing; on the top side two through holes Ø 6.5 mm as a pair centered on the center of the machined base area on the X-axis with 39.1 mm center distance; on the top side two through holes Ø 6.5 mm as a pair centered on the center of the machined base area on the Y-axis with 29.6 mm center distance.",
+  "done_reason": "stop",
+  "prompt": "Base plate 110.4 × 58.4 mm, 9.5 mm high; on the top side a central rectangular pocket 34.8 × 22 mm, whose depth results from 9.5 mm total thickness minus 1.5 mm remaining material; on the top side four through holes Ø 6 mm in a 2×2 grid centered on the center of the machined base area with 37.8 mm outside dimension left–right and 30 mm row spacing; on the top side two through holes Ø 6.5 mm as a pair centered on the center of the machined base area on the X-axis with 39.1 mm center distance; on the top side two through holes Ø 6.5 mm as a pair centered on the center of the machined base area on the Y-axis with 29.6 mm center distance.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_ordB4f_18_1871",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 60.9\nwidth = 49.1\nheight = 17\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().pushPoints([(-29.14, 0), (29.14, 0)]).hole(6.5).faces('>Z').workplane().rarray(26.3, 29.1, 2, 2).hole(5).faces('>Z').workplane().rect(37.3, 24).cutBlind(-6).faces('>Z').workplane().pushPoints([(0, -17.65), (0, 17.65)]).hole(6.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(60.9,49.1,17).faces(\">Z\").workplane().pushPoints([(-29.14,0),(29.14,0)]).hole(6.5).faces(\">Z\").workplane().rarray(26.3,29.1,2,2).hole(5).faces(\">Z\").workplane().rect(37.3,24).cutBlind(-6).faces(\">Z\").workplane().pushPoints([(0,-17.65),(0,17.65)]).hole(6.5)",
+  "german": "Grundplatte 60,9 × 49,1 mm, 17 mm hoch; auf der Oberseite zwei Durchgangsbohrungen Ø 6,5 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der X-Achse mit 58,28 mm Mittelpunktabstand; auf der Oberseite vier Durchgangsbohrungen Ø 5 mm in einem um die Mitte der bearbeiteten Grundfläche zentrierten 2×2-Raster mit 31,3 mm Außenkante-zu-Außenkante-Maß in X-Richtung und 29,1 mm Aussenmass in Y-Richtung; auf der Oberseite eine zentrische rechteckige Tasche 37,3 × 24 mm mit verbleibender Bodenstärke 11 mm; auf der Oberseite zwei Durchgangsbohrungen Ø 6,5 mm als um die Mitte der bearbeiteten Grundfläche zentriertes Paar auf der Y-Achse mit 35,3 mm Mittelpunktabstand.",
+  "translation": "Base plate 60.9 × 49.1 mm, 17 mm high; on the top side two through holes Ø 6.5 mm as a pair centered around the center of the machined base area on the X-axis with 58.28 mm center distance; on the top side four through holes Ø 5 mm in a 2×2 grid centered around the center of the machined base area with 31.3 mm outside edge-to-outside edge dimension in X-direction and 29.1 mm outside dimension in Y-direction; on the top side a centered rectangular pocket 37.3 × 24 mm with remaining floor thickness 11 mm; on the top side two through holes Ø 6.5 mm as a pair centered around the center of the machined base area on the Y-axis with 35.3 mm center distance.",
+  "done_reason": "stop",
+  "prompt": "Base plate 60.9 × 49.1 mm, 17 mm high; on the top side two through holes Ø 6.5 mm as a pair centered around the center of the machined base area on the X-axis with 58.28 mm center distance; on the top side four through holes Ø 5 mm in a 2×2 grid centered around the center of the machined base area with 31.3 mm outside edge-to-outside edge dimension in X-direction and 29.1 mm outside dimension in Y-direction; on the top side a centered rectangular pocket 37.3 × 24 mm with remaining floor thickness 11 mm; on the top side two through holes Ø 6.5 mm as a pair centered around the center of the machined base area on the Y-axis with 35.3 mm center distance.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_806_2",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 110.0\nwidth = 52.0\nheight = 19.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().slot2D(46.5, 10.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").box(110.0,52.0,19.5).faces(\">Z\").workplane().slot2D(46.5,10.0,0).cutThruAll()",
+  "german": "Grundplatte 110 × 52 mm, 19,5 mm hoch; auf der Oberseite ein zentrisches horizontales durchgehendes Langloch mit 46,5 mm Gesamtlänge einschließlich Rundungen und 10 mm Breite, wobei die Länge des geraden Mittelteils die Differenz dieser beiden Maße ist.",
+  "translation": "Base plate 110 × 52 mm, 19.5 mm high; on the top side a central horizontal throughgoing slot with 46.5 mm total length including radii and 10 mm width, the length of the straight middle part being the difference between these two dimensions.",
+  "done_reason": "stop",
+  "prompt": "Base plate 110 × 52 mm, 19.5 mm high; on the top side a central horizontal throughgoing slot with 46.5 mm total length including radii and 10 mm width, the length of the straight middle part being the difference between these two dimensions.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_806_39",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 76.0\nwidth = 57.5\nheight = 19.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().slot2D(24.0, 11.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").box(76.0,57.5,19.5).faces(\">Z\").workplane().slot2D(24.0,11.0,0).cutThruAll()",
+  "german": "Grundplatte 76 × 57,5 mm, 19,5 mm hoch; auf der Oberseite ein zentrischer horizontaler Langlochdurchbruch mit 24 mm Gesamtlänge und 11 mm Breite, dessen gerade Strecke zwischen den Rundungen sich aus der Gesamtlänge minus der Breite ergibt.",
+  "translation": "Base plate 76 × 57.5 mm, 19.5 mm high; on the top side a central horizontal slot through opening with 24 mm total length and 11 mm width, whose straight stretch between the radii results from the total length minus the width.",
+  "done_reason": "stop",
+  "prompt": "Base plate 76 × 57.5 mm, 19.5 mm high; on the top side a central horizontal slot through opening with 24 mm total length and 11 mm width, whose straight stretch between the radii results from the total length minus the width.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_806_47",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 105.0\nwidth = 52.5\nheight = 11.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().slot2D(46.0, 7.0, 0).cutThruAll()\n",
+  "target": "result = cq.Workplane(\"XY\").box(105.0,52.5,11.0).faces(\">Z\").workplane().slot2D(46.0,7.0,0).cutThruAll()",
+  "german": "Grundplatte 105 × 52,5 mm, 11 mm hoch; auf der Oberseite einen horizontalen Langlochdurchbruch mit 46 mm Gesamtlänge von Rundungsende zu Rundungsende und 7 mm Breite herstellen; der Geradenanteil ergibt sich aus Gesamtlänge minus Breite.",
+  "translation": "Base plate 105 × 52.5 mm, 11 mm high; create a horizontal slot through the top side with 46 mm total length from radius end to radius end and 7 mm width; the straight part results from total length minus width.",
+  "done_reason": "stop",
+  "prompt": "Base plate 105 × 52.5 mm, 11 mm high; create a horizontal slot through the top side with 46 mm total length from radius end to radius end and 7 mm width; the straight part results from total length minus width.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_814_12",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 94.0\nwidth = 47.0\nheight = 8.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().center(20.5, 0).rect(24.5, 13.0).cutBlind(-2.75)\n",
+  "target": "result = cq.Workplane(\"XY\").box(94.0,47.0,8.5).faces(\">Z\").workplane().center(20.5,0).rect(24.5,13.0).cutBlind(-2.75)",
+  "german": "Grundplatte 94 × 47 mm, 8,5 mm hoch; auf der Oberseite eine rechteckige Tasche 24,5 × 13 mm, deren Mittelpunkt 26,5 mm von der rechten Außenkante und auf der horizontalen Mittellinie liegt, mit verbleibender Bodenstärke 5,75 mm.",
+  "translation": "Base plate 94 × 47 mm, 8.5 mm high; on the top side a rectangular pocket 24.5 × 13 mm, whose center is 26.5 mm from the right outer edge and lies on the horizontal center line, with remaining floor thickness 5.75 mm.",
+  "done_reason": "stop",
+  "prompt": "Base plate 94 × 47 mm, 8.5 mm high; on the top side a rectangular pocket 24.5 × 13 mm, whose center is 26.5 mm from the right outer edge and lies on the horizontal center line, with remaining floor thickness 5.75 mm.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_814_24",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 81.0\nwidth = 40.5\nheight = 10.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().center(18.5, 0).rect(17.0, 11.0).cutBlind(-3.0)\n",
+  "target": "result = cq.Workplane(\"XY\").box(81.0,40.5,10.0).faces(\">Z\").workplane().center(18.5,0).rect(17.0,11.0).cutBlind(-3.0)",
+  "german": "Grundplatte 81 × 40,5 mm, 10 mm hoch; auf der Oberseite eine rechteckige Tasche 17 × 11 mm, deren Mittelpunkt von der rechten Außenkante horizontal 22 mm nach innen liegt und auf der horizontalen Mittellinie (Y = 0) liegt, mit 7 mm Restboden.",
+  "translation": "Base plate 81 × 40.5 mm, 10 mm high; on the top side a rectangular pocket 17 × 11 mm, whose center lies 22 mm inward from the right outer edge horizontally and lies on the horizontal center line (Y = 0), with 7 mm remaining floor thickness",
+  "done_reason": "stop",
+  "prompt": "Base plate 81 × 40.5 mm, 10 mm high; on the top side a rectangular pocket 17 × 11 mm, whose center lies 22 mm inward from the right outer edge horizontally and lies on the horizontal center line (Y = 0), with 7 mm remaining floor thickness\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_814_39",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 63.5\nwidth = 52.0\nheight = 8.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().center(-14.5, 0).rect(17.0, 17.0).cutBlind(-2.75)\n",
+  "target": "result = cq.Workplane(\"XY\").box(63.5,52.0,8.0).faces(\">Z\").workplane().center(-14.5,0).rect(17.0,17.0).cutBlind(-2.75)",
+  "german": "Grundplatte 63,5 × 52 mm, 8 mm hoch; auf der Oberseite eine rechteckige Tasche 17 × 17 mm, deren Mittelpunkt von der linken Außenkante horizontal 17,25 mm nach innen und auf der horizontalen Mittellinie liegt, und die von der Oberseite aus nur so tief ausgeführt wird, dass unten 5,25 mm Material verbleiben.",
+  "translation": "Base plate 63.5 × 52 mm, 8 mm high; on the top side a rectangular pocket 17 × 17 mm, whose center is horizontally 17.25 mm inward from the left outer edge and lies on the horizontal center line, and which is only machined from the top side to a depth that leaves 5.25 mm material remaining at the bottom.",
+  "done_reason": "stop",
+  "prompt": "Base plate 63.5 × 52 mm, 8 mm high; on the top side a rectangular pocket 17 × 17 mm, whose center is horizontally 17.25 mm inward from the left outer edge and lies on the horizontal center line, and which is only machined from the top side to a depth that leaves 5.25 mm material remaining at the bottom.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_814_47",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 64.0\nwidth = 48.0\nheight = 16.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().center(15.5, 0).rect(19.0, 21.0).cutBlind(-4.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(64.0,48.0,16.0).faces(\">Z\").workplane().center(15.5,0).rect(19.0,21.0).cutBlind(-4.5)",
+  "german": "Grundplatte 64 × 48 mm, 16 mm hoch; auf der Oberseite eine rechteckige Tasche 19 × 21 mm, deren Mittelpunkt 16,5 mm von der rechten Außenkante des Grundkörpers und auf der horizontalen Mittellinie liegt, mit 11,5 mm verbleibender Bodenstärke.",
+  "translation": "Base plate 64 × 48 mm, 16 mm high; on the top side a rectangular pocket 19 × 21 mm, whose center is 16.5 mm from the right outer edge of the base body and lies on the horizontal center line, with 11.5 mm remaining floor thickness.",
+  "done_reason": "stop",
+  "prompt": "Base plate 64 × 48 mm, 16 mm high; on the top side a rectangular pocket 19 × 21 mm, whose center is 16.5 mm from the right outer edge of the base body and lies on the horizontal center line, with 11.5 mm remaining floor thickness.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_839_35",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 66.5\nwidth = 52.0\nheight = 40.5\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().hole(18.5).faces('>Z').workplane().rarray(29.5, 23.0, 2, 2).hole(6.0).faces('>Z').workplane().rarray(42.5, 1, 2, 1).hole(6.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(66.5,52.0,40.5).faces(\">Z\").workplane().hole(18.5).faces(\">Z\").workplane().rarray(29.5,23.0,2,2).hole(6.0).faces(\">Z\").workplane().rarray(42.5,1,2,1).hole(6.5)",
+  "german": "Grundplatte 66,5 × 52 mm, Höhe 40,5 mm; auf der Oberseite eine zentrische Durchgangsbohrung Ø 18,5 mm; auf der Oberseite vier Durchgangsbohrungen Ø 6 mm als um die Mitte der Oberseite zentriertes 2×2-Raster mit 35,5 mm horizontalem Außenmaß und 23 mm vertikalem Mittelpunktabstand; auf der Oberseite zwei Durchgangsbohrungen Ø 6,5 mm als um die Mitte der Oberseite symmetrisches Paar auf der horizontalen Mittellinie mit 49 mm Außenmaß von linker zu rechter Bohrungskante.",
+  "translation": "Base plate 66.5 × 52 mm, height 40.5 mm; on the top side a central through hole Ø 18.5 mm; on the top side four through holes Ø 6 mm as a 2×2 grid centered on the center of the top side with 35.5 mm horizontal outside dimension and 23 mm vertical center distance; on the top side two through holes Ø 6.5 mm as a symmetrical pair around the center of the top side on the horizontal center line with 49 mm outside dimension from left to right hole edge.",
+  "done_reason": "stop",
+  "prompt": "Base plate 66.5 × 52 mm, height 40.5 mm; on the top side a central through hole Ø 18.5 mm; on the top side four through holes Ø 6 mm as a 2×2 grid centered on the center of the top side with 35.5 mm horizontal outside dimension and 23 mm vertical center distance; on the top side two through holes Ø 6.5 mm as a symmetrical pair around the center of the top side on the horizontal center line with 49 mm outside dimension from left to right hole edge.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_839_51",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 60.5\nwidth = 59.5\nheight = 38.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().hole(15.5).faces('>Z').workplane().rarray(21.5, 30.0, 2, 2).hole(5.5).faces('>Z').workplane().rarray(25.5, 1, 2, 1).hole(5.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(60.5,59.5,38.0).faces(\">Z\").workplane().hole(15.5).faces(\">Z\").workplane().rarray(21.5,30.0,2,2).hole(5.5).faces(\">Z\").workplane().rarray(25.5,1,2,1).hole(5.5)",
+  "german": "Grundplatte 60,5 × 59,5 mm, 38 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 15,5 mm; auf der Oberseite vier Durchgangsbohrungen Ø 5,5 mm in einem auf die Mitte der bearbeiteten Grundfläche zentrierten 2×2-Raster mit 27 mm Außenabstand in X-Richtung und 30 mm Abstand der beiden Reihen; auf der Oberseite zwei Durchgangsbohrungen Ø 5,5 mm als auf Y = 0 liegendes, um die Mitte der bearbeiteten Grundfläche symmetrisches Paar mit 31 mm Außenabstand in X-Richtung.",
+  "translation": "Base plate 60.5 × 59.5 mm, 38 mm high; on the top side a central through hole Ø 15.5 mm; on the top side four through holes Ø 5.5 mm in a 2×2 grid centered on the center of the machined base area with 27 mm outer spacing in X-direction and 30 mm spacing of the two rows; on the top side two through holes Ø 5.5 mm as a Y = 0 lying, symmetric pair around the center of the machined base area with 31 mm outer spacing in X-direction.",
+  "done_reason": "stop",
+  "prompt": "Base plate 60.5 × 59.5 mm, 38 mm high; on the top side a central through hole Ø 15.5 mm; on the top side four through holes Ø 5.5 mm in a 2×2 grid centered on the center of the machined base area with 27 mm outer spacing in X-direction and 30 mm spacing of the two rows; on the top side two through holes Ø 5.5 mm as a Y = 0 lying, symmetric pair around the center of the machined base area with 31 mm outer spacing in X-direction.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_839_62",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 71.0\nwidth = 42.0\nheight = 35.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().hole(16.0).faces('>Z').workplane().rarray(29.5, 15.0, 2, 2).hole(4.5).faces('>Z').workplane().rarray(39.5, 1, 2, 1).hole(7.0)\n",
+  "target": "result = cq.Workplane(\"XY\").box(71.0,42.0,35.0).faces(\">Z\").workplane().hole(16.0).faces(\">Z\").workplane().rarray(29.5,15.0,2,2).hole(4.5).faces(\">Z\").workplane().rarray(39.5,1,2,1).hole(7.0)",
+  "german": "Grundplatte 71 × 42 mm, 35 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 16 mm; auf der Oberseite ein um die Mitte der Oberseite zentriertes 2×2-Lochbild mit Durchgangsbohrungen Ø 4,5 mm, wobei das Maß von äußerer Lochkante zu äußerer Lochkante in X-Richtung 34 mm und die Y-Teilung Mitte-Mitte 15 mm beträgt; auf der Oberseite ein um die Mitte der Oberseite zentriertes Lochpaar auf der horizontalen Mittellinie mit Durchgangsbohrungen Ø 7 mm, deren äußere Lochkanten 46,5 mm voneinander entfernt sind.",
+  "translation": "Base plate 71 × 42 mm, 35 mm high; on the top side a central through hole Ø 16 mm; on the top side a 2×2 hole pattern centered around the center of the top side with through holes Ø 4.5 mm, where the distance from outer hole edge to outer hole edge in X-direction is 34 mm and the Y-pitch center-to-center is 15 mm; on the top side a hole pair centered around the center of the top side on the horizontal center line with through holes Ø 7 mm, whose outer hole edges are 46.5 mm apart.",
+  "done_reason": "stop",
+  "prompt": "Base plate 71 × 42 mm, 35 mm high; on the top side a central through hole Ø 16 mm; on the top side a 2×2 hole pattern centered around the center of the top side with through holes Ø 4.5 mm, where the distance from outer hole edge to outer hole edge in X-direction is 34 mm and the Y-pitch center-to-center is 15 mm; on the top side a hole pair centered around the center of the top side on the horizontal center line with through holes Ø 7 mm, whose outer hole edges are 46.5 mm apart.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "B_v2_847_23",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 56.5\nwidth = 51.0\nheight = 45.0\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().hole(10.0).faces('>Z').workplane().rarray(35.0, 1, 2, 1).hole(5.0).faces('>Z').workplane().rarray(23.5, 25.5, 2, 2).hole(5.5).faces('>Z').workplane().center(-9.0, 0).rect(16.0, 18.0).cutBlind(-12.5)\n",
+  "target": "result = cq.Workplane(\"XY\").box(56.5,51.0,45.0).faces(\">Z\").workplane().hole(10.0).faces(\">Z\").workplane().rarray(35.0,1,2,1).hole(5.0).faces(\">Z\").workplane().rarray(23.5,25.5,2,2).hole(5.5).faces(\">Z\").workplane().center(-9.0,0).rect(16.0,18.0).cutBlind(-12.5)",
+  "german": "Grundplatte 56,5 × 51 × 45 mm; auf der Oberseite eine zentrische Durchgangsbohrung Ø 10 mm; auf der Oberseite zwei Durchgangsbohrungen Ø 5 mm als auf der X-Achse zentriertes Paar, deren Außenmaß von linker bis rechter Bohrungskante 40 mm beträgt; auf der Oberseite ein zentrisches 2×2-Lochbild mit Durchgangsbohrungen Ø 5,5 mm, dessen Außenmaß in X von äußerer Lochkante zu äußerer Lochkante 29 mm und dessen Mittenabstand in Y 25,5 mm beträgt; auf der Oberseite eine rechteckige Tasche 16 × 18 mm, deren Mittelpunkt 19,25 mm von der linken Außenkante und auf der horizontalen Mittellinie liegt, mit 32,5 mm Restbodenstärke.",
+  "translation": "Base plate 56.5 × 51 × 45 mm; on the top side a central through hole Ø 10 mm; on the top side two through holes Ø 5 mm as an X-axis centered pair, whose outside dimension from left to right hole edge is 40 mm; on the top side a central 2×2-hole pattern with through holes Ø 5.5 mm, whose outside dimension in X from outer hole edge to outer hole edge is 29 mm and whose center distance in Y is 25.5 mm; on the top side a rectangular pocket 16 × 18 mm, whose center is 19.25 mm from the left outer edge and lies on the horizontal center line, with 32.5 mm remaining floor thickness.",
+  "done_reason": "stop",
+  "prompt": "Base plate 56.5 × 51 × 45 mm; on the top side a central through hole Ø 10 mm; on the top side two through holes Ø 5 mm as an X-axis centered pair, whose outside dimension from left to right hole edge is 40 mm; on the top side a central 2×2-hole pattern with through holes Ø 5.5 mm, whose outside dimension in X from outer hole edge to outer hole edge is 29 mm and whose center distance in Y is 25.5 mm; on the top side a rectangular pocket 16 × 18 mm, whose center is 19.25 mm from the left outer edge and lies on the horizontal center line, with 32.5 mm remaining floor thickness.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "mid_2358",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 62.5\nthickness = 12.0\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(44.5).faces('>Z').workplane().polarArray(26.8, 0, 360, 7).hole(3.5)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(31.25).extrude(12.0).faces(\">Z\").workplane().hole(44.5).faces(\">Z\").workplane().polarArray(26.8,0,360,7).hole(3.5)",
+  "german": "Zylindrischer Grundkörper Ø 62,5 mm, 12 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 44,5; auf der Oberseite sieben Durchgangsbohrungen Ø 3,5 gleichmäßig auf einem Lochkreis Ø 53,6 um die Mitte verteilen, erste Position bei 0° auf +X und die weiteren Positionen gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 62.5 mm, 12 mm high; on the top side a central through hole Ø 44.5; on the top side seven through holes Ø 3.5 evenly distributed on a bolt circle Ø 53.6 around the center, first position at 0° on +X and the further positions counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 62.5 mm, 12 mm high; on the top side a central through hole Ø 44.5; on the top side seven through holes Ø 3.5 evenly distributed on a bolt circle Ø 53.6 around the center, first position at 0° on +X and the further positions counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "midhard_7000",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "disc",
+  "edit_parameter": "diameter",
+  "program": "import cadquery as cq\n\ndiameter = 68.0\nthickness = 12.5\n\nresult = cq.Workplane('XY').circle(diameter / 2).extrude(thickness).faces('>Z').workplane().hole(44.5).faces('>Z').workplane().polarArray(28.1, 0, 360, 6).hole(3.0)\n",
+  "target": "result = cq.Workplane(\"XY\").circle(34.0).extrude(12.5).faces(\">Z\").workplane().hole(44.5).faces(\">Z\").workplane().polarArray(28.1,0,360,6).hole(3.0)",
+  "german": "Zylindrischer Grundkörper Ø 68 mm, 12,5 mm hoch; auf der Oberseite eine zentrische Durchgangsbohrung Ø 44,5; auf der Oberseite sechs Durchgangsbohrungen Ø 3 gleichmäßig auf einem Lochkreis Ø 56,2 um die Mitte verteilt, erste Position bei 0° auf +X und die weiteren Positionen gegen den Uhrzeigersinn über 360°.",
+  "translation": "Cylindrical base body Ø 68 mm, 12.5 mm high; on the top side a central through hole Ø 44.5; on the top side six through holes Ø 3 evenly distributed on a bolt circle Ø 56.2 around the center, first position at 0° on +X and the further positions counterclockwise over 360°.",
+  "done_reason": "stop",
+  "prompt": "Cylindrical base body Ø 68 mm, 12.5 mm high; on the top side a central through hole Ø 44.5; on the top side six through holes Ø 3 evenly distributed on a bolt circle Ø 56.2 around the center, first position at 0° on +X and the further positions counterclockwise over 360°.\n\nThe base body is a disc on the Z axis with its bottom face at Z=0. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ },
+ {
+  "uid": "nt_ordB4f_18_1822",
+  "checks": {
+   "convert": true,
+   "build": true,
+   "same": true,
+   "edit": true
+  },
+  "kind": "box",
+  "edit_parameter": "length",
+  "program": "import cadquery as cq\n\nlength = 112.3\nwidth = 56.2\nheight = 12\n\nresult = cq.Workplane('XY').box(length, width, height).faces('>Z').workplane().rarray(28.5, 28.6, 2, 2).hole(6).faces('>Z').workplane().pushPoints([(0, -12.36), (0, 12.36)]).hole(5.5).faces('>Z').workplane().pushPoints([(-20.91, 0), (20.91, 0)]).hole(5.5).faces('>Z').workplane().rect(37.9, 23.9).cutBlind(-6)\n",
+  "target": "result = cq.Workplane(\"XY\").box(112.3,56.2,12).faces(\">Z\").workplane().rarray(28.5,28.6,2,2).hole(6).faces(\">Z\").workplane().pushPoints([(0,-12.36),(0,12.36)]).hole(5.5).faces(\">Z\").workplane().pushPoints([(-20.91,0),(20.91,0)]).hole(5.5).faces(\">Z\").workplane().rect(37.9,23.9).cutBlind(-6)",
+  "german": "Grundplatte 112,3 × 56,2 mm, 12 mm hoch; auf der Oberseite vier zentrische Durchgangsbohrungen Ø 6 in einem um die Plattenmitte zentrierten 2×2-Raster mit 28,5 mm Teilung in X- und 28,6 mm Teilung in Y-Richtung; auf der Oberseite ein um die Plattenmitte zentriertes Paar Durchgangsbohrungen Ø 5,5 auf der Y-Achse mit 24,72 mm Mittelpunktabstand; auf der Oberseite ein um die Plattenmitte zentriertes Paar Durchgangsbohrungen Ø 5,5 auf der X-Achse mit 41,82 mm Mittelpunktabstand; auf der Oberseite eine zentrische rechteckige Tasche 37,9 × 23,9 mm, 6 mm tief, so dass 6 mm Restbodenstärke verbleiben.",
+  "translation": "Base plate 112.3 × 56.2 mm, 12 mm high; on the top side four central through holes Ø 6 in a 2×2 grid centered on the plate center with 28.5 mm pitch in X and 28.6 mm pitch in Y direction; on the top side a pair of through holes Ø 5.5 centered on the plate center on the Y-axis with 24.72 mm center distance; on the top side a pair of through holes Ø 5.5 centered on the plate center on the X-axis with 41.82 mm center distance; on the top side a central rectangular pocket 37.9 × 23.9 mm, 6 mm deep, leaving 6 mm remaining floor thickness.",
+  "done_reason": "stop",
+  "prompt": "Base plate 112.3 × 56.2 mm, 12 mm high; on the top side four central through holes Ø 6 in a 2×2 grid centered on the plate center with 28.5 mm pitch in X and 28.6 mm pitch in Y direction; on the top side a pair of through holes Ø 5.5 centered on the plate center on the Y-axis with 24.72 mm center distance; on the top side a pair of through holes Ø 5.5 centered on the plate center on the X-axis with 41.82 mm center distance; on the top side a central rectangular pocket 37.9 × 23.9 mm, 6 mm deep, leaving 6 mm remaining floor thickness.\n\nThe base body is a box centred at the origin on all three axes, with its length along X, width along Y and height along Z. Right means +X, left means -X, back means +Y, front means -Y and top means +Z."
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-flange-01",
+  "wall_seconds": 18.691,
+  "first_token_seconds": 0.583,
+  "peak_mlx_bytes": 8748270022,
+  "prompt_tokens": 243,
+  "generation_tokens": 272,
+  "finish_reason": "stop",
+  "inference_error": null
+}

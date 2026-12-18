@@ -1,0 +1,186 @@
+[
+  {
+    "id": "plate_slot_pair-01",
+    "family": "plate",
+    "group": "plate_slot_pair",
+    "prompt": "Create a 128 by 71 by 8 mm plate extending along positive X, Y and Z from the origin. Cut two identical through-slots aligned along X, each a capsule 40 mm long overall and 11 mm wide. Both centers are halfway along X and offset 13 mm to either side of the Y midpoint.",
+    "parameters": {
+      "length": 128,
+      "width": 71,
+      "thickness": 8,
+      "slot_length": 40,
+      "slot_width": 11,
+      "offset": 13
+    },
+    "edit_parameter": "length",
+    "edits": [
+      120,
+      141
+    ]
+  },
+  {
+    "id": "plate_slot_pair-02",
+    "family": "plate",
+    "group": "plate_slot_pair",
+    "prompt": "Create a 131 by 73 by 9 mm plate extending along positive X, Y and Z from the origin. Cut two identical through-slots aligned along X, each a capsule 37 mm long overall and 7 mm wide. Both centers are halfway along X and offset 15 mm to either side of the Y midpoint.",
+    "parameters": {
+      "length": 131,
+      "width": 73,
+      "thickness": 9,
+      "slot_length": 37,
+      "slot_width": 7,
+      "offset": 15
+    },
+    "edit_parameter": "length",
+    "edits": [
+      123,
+      144
+    ]
+  },
+  {
+    "id": "bracket_foot_holes-01",
+    "family": "bracket",
+    "group": "bracket_foot_holes",
+    "prompt": "Produce an L bracket with a 77 mm X by 48 mm Y foot from the origin and an upright at X=0 reaching Z=64 mm. Both legs have thickness 7 mm and occupy positive axes. The upright is unperforated. Drill two vertical through-holes of diameter 10 mm in the foot, 12 mm from its far X edge, at one quarter and three quarters of its Y width.",
+    "parameters": {
+      "foot": 77,
+      "width": 48,
+      "thickness": 7,
+      "height": 64,
+      "hole": 10,
+      "inset": 12
+    },
+    "edit_parameter": "foot",
+    "edits": [
+      69,
+      90
+    ]
+  },
+  {
+    "id": "bracket_foot_holes-02",
+    "family": "bracket",
+    "group": "bracket_foot_holes",
+    "prompt": "Produce an L bracket with a 80 mm X by 50 mm Y foot from the origin and an upright at X=0 reaching Z=61 mm. Both legs have thickness 8 mm and occupy positive axes. The upright is unperforated. Drill two vertical through-holes of diameter 6 mm in the foot, 14 mm from its far X edge, at one quarter and three quarters of its Y width.",
+    "parameters": {
+      "foot": 80,
+      "width": 50,
+      "thickness": 8,
+      "height": 61,
+      "hole": 6,
+      "inset": 14
+    },
+    "edit_parameter": "foot",
+    "edits": [
+      72,
+      93
+    ]
+  },
+  {
+    "id": "flange_seal_groove-01",
+    "family": "flange",
+    "group": "flange_seal_groove",
+    "prompt": "Make a flange with outside diameter 103 mm, through bore diameter 33 mm and thickness 15 mm. Center it on Z with its bottom at Z=0. Cut a top annular groove 5 mm deep. Its radial centerline is 15 mm inward from the outer radius and the groove is 4 mm wide radially. Leave the remaining ring solid.",
+    "parameters": {
+      "outer": 103,
+      "thickness": 15,
+      "bore": 33,
+      "depth": 5,
+      "inset": 15,
+      "groove": 4
+    },
+    "edit_parameter": "outer",
+    "edits": [
+      95,
+      116
+    ]
+  },
+  {
+    "id": "flange_seal_groove-02",
+    "family": "flange",
+    "group": "flange_seal_groove",
+    "prompt": "Make a flange with outside diameter 106 mm, through bore diameter 34 mm and thickness 17 mm. Center it on Z with its bottom at Z=0. Cut a top annular groove 2 mm deep. Its radial centerline is 11 mm inward from the outer radius and the groove is 6 mm wide radially. Leave the remaining ring solid.",
+    "parameters": {
+      "outer": 106,
+      "thickness": 17,
+      "bore": 34,
+      "depth": 2,
+      "inset": 11,
+      "groove": 6
+    },
+    "edit_parameter": "outer",
+    "edits": [
+      98,
+      119
+    ]
+  },
+  {
+    "id": "shaft_through_bore-01",
+    "family": "shaft",
+    "group": "shaft_through_bore",
+    "prompt": "Create a stepped tube on the Z axis, from Z=0 to 111 mm. The lower 55% has outside diameter 38 mm and the upper 45% has outside diameter 26 mm. Bore a concentric Ø11 mm hole through its full length. Use a square shoulder.",
+    "parameters": {
+      "length": 111,
+      "major": 38,
+      "minor": 26,
+      "bore": 11
+    },
+    "edit_parameter": "length",
+    "edits": [
+      103,
+      124
+    ]
+  },
+  {
+    "id": "shaft_through_bore-02",
+    "family": "shaft",
+    "group": "shaft_through_bore",
+    "prompt": "Create a stepped tube on the Z axis, from Z=0 to 114 mm. The lower 55% has outside diameter 40 mm and the upper 45% has outside diameter 27 mm. Bore a concentric Ø8 mm hole through its full length. Use a square shoulder.",
+    "parameters": {
+      "length": 114,
+      "major": 40,
+      "minor": 27,
+      "bore": 8
+    },
+    "edit_parameter": "length",
+    "edits": [
+      106,
+      127
+    ]
+  },
+  {
+    "id": "block_through_window-01",
+    "family": "block",
+    "group": "block_through_window",
+    "prompt": "Make a 92 by 55 by 21 mm block from the origin into positive X, Y and Z. Cut an axis-aligned rectangular window straight through Z. Leave a 18 mm end wall at both X sides and a 13 mm side wall at both Y sides. Use square corners.",
+    "parameters": {
+      "length": 92,
+      "width": 55,
+      "height": 21,
+      "rim_x": 18,
+      "rim_y": 13
+    },
+    "edit_parameter": "length",
+    "edits": [
+      84,
+      105
+    ]
+  },
+  {
+    "id": "block_through_window-02",
+    "family": "block",
+    "group": "block_through_window",
+    "prompt": "Make a 95 by 57 by 22 mm block from the origin into positive X, Y and Z. Cut an axis-aligned rectangular window straight through Z. Leave a 15 mm end wall at both X sides and a 9 mm side wall at both Y sides. Use square corners.",
+    "parameters": {
+      "length": 95,
+      "width": 57,
+      "height": 22,
+      "rim_x": 15,
+      "rim_y": 9
+    },
+    "edit_parameter": "length",
+    "edits": [
+      87,
+      108
+    ]
+  }
+]

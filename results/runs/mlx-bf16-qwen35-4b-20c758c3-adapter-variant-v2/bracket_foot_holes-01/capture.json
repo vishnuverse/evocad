@@ -1,0 +1,10 @@
+{
+  "case_id": "bracket_foot_holes-01",
+  "wall_seconds": 13.213,
+  "first_token_seconds": 0.749,
+  "peak_mlx_bytes": 9211350718,
+  "prompt_tokens": 260,
+  "generation_tokens": 179,
+  "finish_reason": "stop",
+  "inference_error": null
+}

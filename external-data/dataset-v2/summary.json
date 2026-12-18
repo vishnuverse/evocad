@@ -1,0 +1,16 @@
+{
+ "ours": 1080,
+ "outside_kept": 185,
+ "total": 1265,
+ "rejected": {
+  "numbers_differ": 4,
+  "direction_words_differ": 1
+ },
+ "outside_kinds": {
+  "box": 131,
+  "disc": 54
+ },
+ "unique_outside_code": 173,
+ "sha256": "3356160395d0f3be395bf651a638fb54bb2b657512c78bfdd427fdc1f37c1642",
+ "attribution": "Outside rows adapted from mc9901708/CadQuery-Bauteilbeschreibungen-DE (rev 07509d62), CC BY 4.0. Changes: machine translation to English (qwen3:32b), added coordinate sentences, named base dimensions, filtering."
+}

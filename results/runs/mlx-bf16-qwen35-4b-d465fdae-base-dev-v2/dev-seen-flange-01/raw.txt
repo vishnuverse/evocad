@@ -1,0 +1,34 @@
+import cadquery as cq
+
+outer = 123.0
+thickness = 13.0
+bore = 34.0
+hole_dia = 9.5
+rim_offset = 15.0
+
+result = cq.Workplane("XY")
+result.moveTo(outer/2, 0)
+result.circle(outer)
+result.val(thickness)
+result.moveTo(-outer/2, 0)
+result.circle(outer)
+result.val(thickness)
+result.moveTo(0, outer/2)
+result.circle(outer)
+result.val(thickness)
+result.moveTo(0, -outer/2)
+result.circle(outer)
+result.val(thickness)
+result.cut(cq.Workplane("XY").circle(bore/2).moveTo(0,0).val(-thickness))
+result.moveTo(rim_offset, 0)
+result.circle(hole_dia)
+result.val(-thickness)
+result.moveTo(-rim_offset, 0)
+result.circle(hole_dia)
+result.val(-thickness)
+result.moveTo(0, rim_offset)
+result.circle(hole_dia)
+result.val(-thickness)
+result.moveTo(0, -rim_offset)
+result.circle(hole_dia)
+result.val(-thickness)

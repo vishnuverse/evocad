@@ -1,0 +1,232 @@
+import cadquery as cq
+
+height = 90.0
+width = 29.0
+leg_width = 7.0
+leg_height = 55.0
+hole_dia = 6.0
+hole_offset = 9.5
+
+result = cq.Workplane("XY")
+box = result.box((leg_width, width, height))
+result = result.add(box)
+
+wall = result.moveBy((0, 0, height))
+wall = wall.cylinder(d=width, h=leg_height)
+result = result.add(wall)
+
+hole_loc = cq.Workplane("YZ")
+hole_loc = hole_loc.moveTo(0, width/2 - leg_width/2)
+hole_loc = hole_loc.cylinder(d=hole_dia, h=leg_height)
+hole_loc = hole_loc.moveBy((0, 0, -hole_offset))
+result = result.add(hole_loc)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+
+result = result.faces(">Z").workplane().circle(hole_dia/2).extrude(-hole_dia/2)
+result = result.faces(">Z").

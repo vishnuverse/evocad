@@ -1,0 +1,16 @@
+import cadquery as cq
+
+length = 111.0
+lower_len = length * 0.55
+upper_len = length - lower_len
+od_lower = 38.0
+od_upper = 26.0
+bore = 11.0
+
+result = cq.Workplane("bottom")
+result.moveTo(0, 0)
+result.cylinder(od_lower, lower_len)
+result.cylinder(od_upper, upper_len)
+result.hole(bore, length)
+result.faces(">Z").workplane().box(0, 0, 0.5)
+result = result.val()

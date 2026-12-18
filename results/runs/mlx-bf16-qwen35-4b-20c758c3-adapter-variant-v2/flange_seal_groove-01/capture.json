@@ -1,0 +1,10 @@
+{
+  "case_id": "flange_seal_groove-01",
+  "wall_seconds": 11.467,
+  "first_token_seconds": 0.629,
+  "peak_mlx_bytes": 9188459068,
+  "prompt_tokens": 248,
+  "generation_tokens": 155,
+  "finish_reason": "stop",
+  "inference_error": null
+}

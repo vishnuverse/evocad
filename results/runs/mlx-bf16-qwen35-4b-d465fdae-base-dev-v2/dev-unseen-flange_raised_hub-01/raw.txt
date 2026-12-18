@@ -1,0 +1,3 @@
+import cadquery as cq
+outer = 94.0
+result = cq.Workplane("bottom").circle(outer/2).extrude(13).hub(outer/2, 54/2, 7).bore(24)

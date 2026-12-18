@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-unseen-bracket_twin_holes-01",
+  "wall_seconds": 10.686,
+  "first_token_seconds": 0.765,
+  "peak_mlx_bytes": 9245642430,
+  "prompt_tokens": 276,
+  "generation_tokens": 135,
+  "finish_reason": "stop",
+  "inference_error": null
+}

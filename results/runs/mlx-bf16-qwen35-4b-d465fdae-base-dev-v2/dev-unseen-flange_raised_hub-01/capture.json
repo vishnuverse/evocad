@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-unseen-flange_raised_hub-01",
+  "wall_seconds": 4.199,
+  "first_token_seconds": 0.585,
+  "peak_mlx_bytes": 8774091152,
+  "prompt_tokens": 237,
+  "generation_tokens": 56,
+  "finish_reason": "stop",
+  "inference_error": null
+}

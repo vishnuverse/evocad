@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-unseen-shaft_mid_collar-02",
+  "wall_seconds": 270.162,
+  "first_token_seconds": 0.57,
+  "peak_mlx_bytes": 8758067504,
+  "prompt_tokens": 224,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

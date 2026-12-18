@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 143.0
+width = 66.0
+thickness = 7.0
+slot_length = 59.0
+slot_width = 15.0
+
+plate = cq.Workplane(cq.Plane("XY", 0, 0, 0))
+plate = plate.move(0, 0, thickness / 2)
+plate = plate.rect(length, width, cq.Workplane().faces(">Z").val())
+plate = plate.cut(cq.Workplane("XY").moveTo(length / 2, slot_width / 2).circle(slot_width / 2).extrude(slot_length / 2))
+result = plate

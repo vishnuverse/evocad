@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 114
+major = 40
+minor = 27
+bore = 8
+ratio = 0.55
+
+shoulder_z = length * ratio
+lower = cq.Workplane("XY").circle(major / 2).extrude(shoulder_z)
+upper = cq.Workplane("XY", origin=(0, 0, shoulder_z)).circle(minor / 2).extrude(length - shoulder_z)
+shoulder = cq.Workplane("XY", origin=(0, 0, shoulder_z)).circle(major / 2).circle(minor / 2).extrude(length - shoulder_z)
+result = lower.union(upper).cut(shoulder).cutsHolled(bore, length)

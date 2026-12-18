@@ -1,0 +1,10 @@
+import cadquery as cq
+
+length = 128.0
+plate = cq.Workplane(cq.Plane.XY).box(length, length, 8)
+slot_w = 11.0
+slot_l = 40.0
+offset = 13.0
+plate = plate.cut(cq.Workplane("front").circle(slot_w/2).moveTo(length/2, -offset).capsule(slot_l, slot_w))
+plate = plate.cut(cq.Workplane("front").circle(slot_w/2).moveTo(length/2, offset).capsule(slot_l, slot_w))
+result = plate

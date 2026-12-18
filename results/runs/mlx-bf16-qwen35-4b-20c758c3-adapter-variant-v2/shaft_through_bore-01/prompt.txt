@@ -1,0 +1,15 @@
+<|im_start|>user
+Create a stepped tube on the Z axis, from Z=0 to 111 mm. The lower 55% has outside diameter 38 mm and the upper 45% has outside diameter 26 mm. Bore a concentric Ø11 mm hole through its full length. Use a square shoulder.
+
+Return one complete Python program using CadQuery. Declare `length` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

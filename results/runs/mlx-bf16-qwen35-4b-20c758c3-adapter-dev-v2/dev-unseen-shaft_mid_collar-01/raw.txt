@@ -1,0 +1,11 @@
+import cadquery as cq
+
+length = 117
+major = 16
+minor = 32
+width = 8
+
+shoulder_z = length / 2
+shoulder = cq.Workplane("XY").circle(minor / 2).extrude(width)
+shaft = cq.Workplane("XY").circle(major / 2).extrude(shoulder_z)
+result = shoulder.union(shaft)

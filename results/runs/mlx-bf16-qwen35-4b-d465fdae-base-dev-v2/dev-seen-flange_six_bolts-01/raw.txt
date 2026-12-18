@@ -1,0 +1,39 @@
+import cadquery as cq
+
+outer = 159.0
+thickness = 9.0
+bore = 30.0
+bolt_dia = 11.0
+bolt_circ_rim = 17.5
+bolt_circ_r = outer/2 - bolt_circ_rim
+bolt_circ_d = 2*bolt_circ_r
+bolt_circ_r2 = bolt_circ_d/2
+bolt_spacing = 360/6
+
+result = cq.Workplane("XY")
+result.moveTo(bolt_circ_r, 0)
+for i in range(6):
+    result.moveTo(bolt_circ_r, cq.math.cos(i*bolt_spacing)*bolt_circ_r + cq.math.sin(i*bolt_spacing)*bolt_circ_r)
+result.circle(bolt_dia/2).extrude(-thickness/2)
+result.moveTo(bolt_circ_r, 0)
+for i in range(6):
+    result.moveTo(bolt_circ_r, cq.math.cos(i*bolt_spacing)*bolt_circ_r + cq.math.sin(i*bolt_spacing)*bolt_circ_r)
+result.circle(bolt_dia/2).extrude(thickness/2)
+result.moveTo(0,0)
+result.circle(bore/2).extrude(-thickness)
+result = result.val()
+result = cq.Workplane("XY").moveTo(0,0).circle(outer/2).extrude(thickness)
+result = result.cut(cq.Workplane("XY").moveTo(0,0).circle(bore/2).extrude(-thickness))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, 0).circle(bolt_dia/2).extrude(-thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(60)*bolt_circ_r + cq.math.sin(60)*bolt_circ_r).circle(bolt_dia/2).extrude(-thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(120)*bolt_circ_r + cq.math.sin(120)*bolt_circ_r).circle(bolt_dia/2).extrude(-thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(180)*bolt_circ_r + cq.math.sin(180)*bolt_circ_r).circle(bolt_dia/2).extrude(-thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(240)*bolt_circ_r + cq.math.sin(240)*bolt_circ_r).circle(bolt_dia/2).extrude(-thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(300)*bolt_circ_r + cq.math.sin(300)*bolt_circ_r).circle(bolt_dia/2).extrude(-thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, 0).circle(bolt_dia/2).extrude(thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(60)*bolt_circ_r + cq.math.sin(60)*bolt_circ_r).circle(bolt_dia/2).extrude(thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(120)*bolt_circ_r + cq.math.sin(120)*bolt_circ_r).circle(bolt_dia/2).extrude(thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(180)*bolt_circ_r + cq.math.sin(180)*bolt_circ_r).circle(bolt_dia/2).extrude(thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(240)*bolt_circ_r + cq.math.sin(240)*bolt_circ_r).circle(bolt_dia/2).extrude(thickness/2))
+result = result.cut(cq.Workplane("XY").moveTo(bolt_circ_r, cq.math.cos(300)*bolt_circ_r + cq.math.sin(300)*bolt_circ_r).circle(bolt_dia/2).extrude(thickness/2))
+result = result.val()

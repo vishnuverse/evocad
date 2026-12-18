@@ -1,0 +1,15 @@
+<|im_start|>user
+A flat plate is needed with its lower corner at the origin, 143 mm along X by 66 mm along Y, 7 mm thick. Open a single obround slot through it at its middle, running lengthwise in X; end to end it is 59 mm and across it is 15 mm.
+
+Return one complete Python program using CadQuery. Declare `length` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,10 @@
+{
+  "case_id": "flange-02",
+  "wall_seconds": 10.168,
+  "first_token_seconds": 0.626,
+  "peak_mlx_bytes": 9163031012,
+  "prompt_tokens": 236,
+  "generation_tokens": 137,
+  "finish_reason": "stop",
+  "inference_error": null
+}

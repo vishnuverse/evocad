@@ -1,0 +1,7 @@
+import cadquery as cq
+outer = 94.0
+thickness = 10.0
+bore = 28.0
+bolt_hole = 7.0
+bolt_offset = 12.0
+result = cq.Workplane("bottom").circle(outer/2).extrude(-thickness).cutThruAll(cq.Workplane("XY").circle(bore/2).moveTo(0,0).extrude(bolt_hole/2).faces(">Z").workplane().circle(bolt_hole/2).moveTo(0,0).extrude(bolt_hole/2).faces(">Z").workplane().circle(bolt_hole/2).moveTo(bolt_offset,0).extrude(bolt_hole/2).faces(">Z").workplane().circle(bolt_hole/2).moveTo(0,bolt_offset).extrude(bolt_hole/2).faces(">Z").workplane().circle(bolt_hole/2).moveTo(-bolt_offset,0).extrude(bolt_hole/2).faces(">Z").workplane().circle(bolt_hole/2).moveTo(0,-bolt_offset).extrude(bolt_hole/2))

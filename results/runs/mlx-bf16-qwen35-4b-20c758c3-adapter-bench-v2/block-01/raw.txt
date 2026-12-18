@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 82
+width = 48
+height = 18
+pocket_x = 27
+pocket_y = 18
+depth = 6
+
+stock = cq.Workplane("XY").box(length, width, height, centered=False)
+pocket = cq.Workplane("XY", origin=(length / 2, width / 2, height - depth))
+pocket = pocket.rect(pocket_x, pocket_y).extrude(depth)
+result = stock.cut(pocket)

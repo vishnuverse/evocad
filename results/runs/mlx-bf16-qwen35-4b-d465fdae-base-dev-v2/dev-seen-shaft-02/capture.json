@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-shaft-02",
+  "wall_seconds": 280.567,
+  "first_token_seconds": 0.563,
+  "peak_mlx_bytes": 8758067520,
+  "prompt_tokens": 224,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

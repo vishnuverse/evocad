@@ -1,0 +1,14 @@
+import cadquery as cq
+length = 115.0
+width = 86.0
+thickness = 4.0
+hole_dia = 5.5
+offset = 16.0
+result = cq.Workplane(cq.Plane("XY"))
+result.moveTo(0, 0)
+result.box(length, width, thickness)
+for i in range(4):
+    x = offset if i % 2 == 0 else length - offset
+    y = offset if i // 2 % 2 == 0 else width - offset
+    result.cylinder(hole_dia, thickness, (x, y))
+result = result.val()

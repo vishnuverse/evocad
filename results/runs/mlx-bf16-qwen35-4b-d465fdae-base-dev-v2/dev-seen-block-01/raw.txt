@@ -1,0 +1,165 @@
+import cadquery as cq
+length = 78.0
+width = 77.0
+height = 18.0
+recess_depth = 11.5
+recess_x = 33.0
+recess_y = 17.0
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.moved(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result.union(result)
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(length/2, width/2, height).box(length, width, height)
+result = result.cut(cq.Workplane(cq.Plane("top")).moveTo(length/2 - recess_x/2, width/2 - recess_y/2, height - recess_depth).box(recess_x, recess_y, recess_depth).faces(">Z").workplane().extrude(-recess_depth))
+result = result
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo

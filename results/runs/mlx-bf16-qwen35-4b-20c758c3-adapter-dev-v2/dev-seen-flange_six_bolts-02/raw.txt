@@ -1,0 +1,14 @@
+import cadquery as cq
+import math
+
+outer = 100
+thickness = 6
+bore = 32
+hole = 3.5
+inset = 17.5
+
+stock = cq.Workplane("XY").circle(outer / 2).circle(bore / 2).extrude(thickness)
+
+radius = outer / 2 - inset
+centers = [(radius * math.cos(i * math.pi / 3), radius * math.sin(i * math.pi / 3)) for i in range(6)]
+result = stock.cut(cq.Workplane("XY").pushPoints(centers).circle(hole / 2).extrude(thickness))

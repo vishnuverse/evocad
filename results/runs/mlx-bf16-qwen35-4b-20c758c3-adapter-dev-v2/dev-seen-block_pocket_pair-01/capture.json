@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-block_pocket_pair-01",
+  "wall_seconds": 10.996,
+  "first_token_seconds": 0.756,
+  "peak_mlx_bytes": 9243905726,
+  "prompt_tokens": 275,
+  "generation_tokens": 141,
+  "finish_reason": "stop",
+  "inference_error": null
+}

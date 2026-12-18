@@ -1,0 +1,11 @@
+import cadquery as cq
+
+length = 115
+width = 86
+thickness = 4
+hole = 5.5
+inset = 16
+
+stock = cq.Workplane("XY").box(length, width, thickness, centered=False)
+cutter = cq.Workplane("XY").pushPoints([(inset, inset), (length - inset, inset), (inset, width - inset), (length - inset, width - inset)]).circle(hole / 2).extrude(thickness)
+result = stock.cut(cutter)

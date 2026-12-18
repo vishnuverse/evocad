@@ -1,0 +1,8 @@
+import cadquery as cq
+outer = 106.0
+inner = 34.0
+thick = 17.0
+groove_depth = 2.0
+groove_width = 6.0
+groove_offset = 11.0
+result = cq.Workplane("bottom").moveTo(0, 0, 0).circle(outer/2).extrude(-thick).cut(cq.Workplane("top").circle((outer/2 - groove_offset - groove_width/2)).extrude(-groove_depth).circle((outer/2 - groove_offset)).extrude(groove_depth))

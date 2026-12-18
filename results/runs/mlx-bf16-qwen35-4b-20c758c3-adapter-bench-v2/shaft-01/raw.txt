@@ -1,0 +1,11 @@
+import cadquery as cq
+
+length = 90
+major = 24
+minor = 16
+ratio = 0.6
+
+shoulder_z = length * ratio
+lower = cq.Workplane("XY").circle(major / 2).extrude(shoulder_z)
+upper = cq.Workplane("XY", origin=(0, 0, shoulder_z)).circle(minor / 2).extrude(length - shoulder_z)
+result = lower.union(upper)

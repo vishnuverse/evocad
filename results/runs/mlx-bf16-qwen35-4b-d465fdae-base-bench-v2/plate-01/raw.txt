@@ -1,0 +1,14 @@
+import cadquery as cq
+
+length = 104.0
+width = 42.0
+thickness = 6.0
+hole_dia = 8.0
+hole_offset = 13.0
+
+result = cq.Workplane("XY")
+result.moveTo(0, 0)
+result.rect(length, width, thickness)
+result.moveTo(hole_offset, 0).circle(hole_dia)
+result.moveTo(length - hole_offset, 0).circle(hole_dia)
+result = result.val()

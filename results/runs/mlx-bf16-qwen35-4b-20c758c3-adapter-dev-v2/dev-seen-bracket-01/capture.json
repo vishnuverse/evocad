@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-bracket-01",
+  "wall_seconds": 10.223,
+  "first_token_seconds": 0.748,
+  "peak_mlx_bytes": 9247772350,
+  "prompt_tokens": 277,
+  "generation_tokens": 130,
+  "finish_reason": "stop",
+  "inference_error": null
+}

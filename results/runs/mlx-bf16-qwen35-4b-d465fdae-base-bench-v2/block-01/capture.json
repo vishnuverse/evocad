@@ -1,0 +1,10 @@
+{
+  "case_id": "block-01",
+  "wall_seconds": 285.237,
+  "first_token_seconds": 0.595,
+  "peak_mlx_bytes": 8772059572,
+  "prompt_tokens": 235,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

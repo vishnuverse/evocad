@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-unseen-plate_corner_holes-01",
+  "wall_seconds": 270.16,
+  "first_token_seconds": 0.567,
+  "peak_mlx_bytes": 8765800808,
+  "prompt_tokens": 230,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

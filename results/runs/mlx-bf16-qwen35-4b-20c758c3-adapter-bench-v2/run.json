@@ -1,0 +1,31 @@
+{
+  "source": "mlx_lm",
+  "representation": "cadquery-v2",
+  "arm": "adapter",
+  "model": "Qwen/Qwen3.5-4B",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "precision": "bf16 base, F32 LoRA r32 alpha64 applied unmerged",
+  "adapter_sha256": "1ba1cfa9bc3443ce8dd9dfd50347969cb4eb09160db3f04dc41544f3104c0ebd",
+  "mlx": "0.32.5",
+  "mlx_lm": "0.32.2",
+  "python": "3.12.15",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "case_sha256": "0345c038f7baef08121192f7ca2ffaca532032cabc72eeec62788dad3c269515",
+  "case_ids": [
+    "plate-01",
+    "plate-02",
+    "bracket-01",
+    "bracket-02",
+    "flange-01",
+    "flange-02",
+    "shaft-01",
+    "shaft-02",
+    "block-01",
+    "block-02"
+  ],
+  "max_tokens": 4096,
+  "temperature": 0,
+  "thinking": false,
+  "load_seconds": 3.85,
+  "created_at": "2026-12-01T22:11:45+05:30"
+}

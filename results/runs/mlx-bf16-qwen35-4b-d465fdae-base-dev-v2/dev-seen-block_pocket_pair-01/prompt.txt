@@ -1,0 +1,15 @@
+<|im_start|>user
+Please make a cuboid from the origin, 140 mm in X, 78 mm in Y and 23 mm in Z. All of the part lies in the positive X, Y and Z directions from the origin. Then sink two equal sharp-cornered recesses into its top, each 26 mm along X by 19 mm along Y and 11 mm deep. Both sit midway across Y; along X their middles are a quarter and three quarters of the way from the origin end.
+
+Return one complete Python program using CadQuery. Declare `length` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,11 @@
+import cadquery as cq
+
+length = 95
+width = 57
+height = 22
+cut_x = 15
+cut_y = 9
+
+stock = cq.Workplane("XY").box(length, width, height, centered=False)
+cutter = cq.Workplane("XY").rect(length - cut_x, width - cut_y).extrude(height)
+result = stock.cut(cutter)

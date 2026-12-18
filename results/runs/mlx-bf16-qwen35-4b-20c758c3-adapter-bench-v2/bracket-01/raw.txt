@@ -1,0 +1,13 @@
+import cadquery as cq
+
+foot = 52
+width = 34
+thickness = 6
+height = 49
+hole = 8
+inset = 11
+
+foot_solid = cq.Workplane("XY").box(foot, width, thickness, centered=False)
+upright = cq.Workplane("XY").box(thickness, width, height, centered=False)
+bore = cq.Workplane("YZ", origin=(0, width / 2, height - inset)).circle(hole / 2).extrude(thickness)
+result = foot_solid.union(upright).cut(bore)

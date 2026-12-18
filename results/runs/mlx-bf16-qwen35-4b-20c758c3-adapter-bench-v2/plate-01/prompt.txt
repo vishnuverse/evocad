@@ -1,0 +1,15 @@
+<|im_start|>user
+Make a single rectangular plate 104 mm along X, 42 mm along Y and 6 mm thick. Place its left edge at X=0, center it on Y=0 and start at Z=0. Drill two 8 mm through-holes on Y=0 with each center 13 mm from its nearest X end.
+
+Return one complete Python program using CadQuery. Declare `length` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

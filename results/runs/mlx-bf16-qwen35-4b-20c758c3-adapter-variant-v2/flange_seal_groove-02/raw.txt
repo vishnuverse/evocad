@@ -1,0 +1,16 @@
+import cadquery as cq
+
+outer = 106
+thickness = 17
+bore = 34
+groove_depth = 2
+inset = 11
+width = 6
+
+stock = cq.Workplane("XY").circle(outer / 2).circle(bore / 2).extrude(thickness)
+radius = outer / 2 - inset
+groove_radius = radius - width / 2
+shoulder_radius = radius
+relief = cq.Workplane("XY", origin=(0, 0, thickness - groove_depth))
+relief.circle(shoulder_radius).circle(groove_radius).extrude(thickness)
+result = stock.cut(relief)

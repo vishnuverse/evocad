@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 90.0
+width = 27.0
+thickness = 12.0
+hole_dia = 10.0
+hole_pos = 22.0
+
+result = cq.Workplane("XY")
+plate = result.move((length/2, 0, 0)).box(length, width, thickness)
+hole1 = plate.cutCircle(hole_dia/2, (hole_pos, 0, 0))
+hole2 = plate.cutCircle(hole_dia/2, (-hole_pos, 0, 0))
+result = hole1.union(hole2)

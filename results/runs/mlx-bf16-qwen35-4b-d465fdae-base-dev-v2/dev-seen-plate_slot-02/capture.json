@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-plate_slot-02",
+  "wall_seconds": 11.693,
+  "first_token_seconds": 0.564,
+  "peak_mlx_bytes": 8772059596,
+  "prompt_tokens": 235,
+  "generation_tokens": 167,
+  "finish_reason": "stop",
+  "inference_error": null
+}

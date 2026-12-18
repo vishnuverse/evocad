@@ -1,0 +1,10 @@
+{
+  "case_id": "plate_slot_pair-02",
+  "wall_seconds": 9.389,
+  "first_token_seconds": 0.565,
+  "peak_mlx_bytes": 8776843732,
+  "prompt_tokens": 239,
+  "generation_tokens": 130,
+  "finish_reason": "stop",
+  "inference_error": null
+}

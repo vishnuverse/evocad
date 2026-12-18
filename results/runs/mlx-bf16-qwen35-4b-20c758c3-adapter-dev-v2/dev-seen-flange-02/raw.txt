@@ -1,0 +1,14 @@
+import cadquery as cq
+
+outer = 150
+thickness = 12
+bore = 11
+bolt = 8
+inset = 13.5
+
+radius = outer / 2
+bolt_radius = radius - inset
+ring = cq.Workplane("XY").circle(radius).circle(bore / 2).extrude(thickness)
+points = [(bolt_radius, 0), (-bolt_radius, 0), (0, bolt_radius), (0, -bolt_radius)]
+cutters = cq.Workplane("XY").pushPoints(points).circle(bolt / 2).extrude(thickness)
+result = ring.cut(cutters)

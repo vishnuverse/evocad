@@ -1,0 +1,15 @@
+<|im_start|>user
+Design an angle bracket that begins at the origin. All of the part lies in the positive X, Y and Z directions from the origin. Its flat leg is 55 mm in the X direction, its width in Y is 29 mm, and the wall rising at X=0 finishes 90 mm above Z=0. Each leg has a 7 mm section. Through that wall, along X, goes a 6 mm hole on the width centre, its axis 9.5 mm beneath the top of the wall.
+
+Return one complete Python program using CadQuery. Declare `height` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

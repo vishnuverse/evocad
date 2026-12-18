@@ -1,0 +1,10 @@
+{
+  "case_id": "plate-01",
+  "wall_seconds": 10.769,
+  "first_token_seconds": 3.305,
+  "peak_mlx_bytes": 8776701096,
+  "prompt_tokens": 239,
+  "generation_tokens": 114,
+  "finish_reason": "stop",
+  "inference_error": null
+}

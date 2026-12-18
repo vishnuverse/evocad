@@ -1,0 +1,11 @@
+import cadquery as cq
+
+outer = 124
+thickness = 13
+hub = 39
+rise = 18
+bore = 25
+
+foot = cq.Workplane("XY").circle(outer / 2).extrude(thickness)
+shaft = cq.Workplane("XY", origin=(0, 0, thickness)).circle(hub / 2).extrude(rise).cutBlind(cq.Workplane("XY", origin=(0, 0, thickness)).circle(bore / 2).extrude(rise))
+result = foot.union(shaft)

@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-block-01",
+  "wall_seconds": 9.236,
+  "first_token_seconds": 0.634,
+  "peak_mlx_bytes": 9204482716,
+  "prompt_tokens": 256,
+  "generation_tokens": 118,
+  "finish_reason": "stop",
+  "inference_error": null
+}

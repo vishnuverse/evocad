@@ -1,0 +1,15 @@
+<|im_start|>user
+Create a 131 by 73 by 9 mm plate extending along positive X, Y and Z from the origin. Cut two identical through-slots aligned along X, each a capsule 37 mm long overall and 7 mm wide. Both centers are halfway along X and offset 15 mm to either side of the Y midpoint.
+
+Return one complete Python program using CadQuery. Declare `length` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

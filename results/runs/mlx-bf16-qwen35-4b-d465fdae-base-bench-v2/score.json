@@ -1,0 +1,147 @@
+{
+  "case_sha256": "0345c038f7baef08121192f7ca2ffaca532032cabc72eeec62788dad3c269515",
+  "cases": 10,
+  "original_pass": 0,
+  "all_stages_pass": 0,
+  "stages_pass": 0,
+  "stale_edits_rejected": null,
+  "by_family": {
+    "plate": {
+      "cases": 2,
+      "original_pass": 0,
+      "all_stages_pass": 0
+    },
+    "bracket": {
+      "cases": 2,
+      "original_pass": 0,
+      "all_stages_pass": 0
+    },
+    "flange": {
+      "cases": 2,
+      "original_pass": 0,
+      "all_stages_pass": 0
+    },
+    "shaft": {
+      "cases": 2,
+      "original_pass": 0,
+      "all_stages_pass": 0
+    },
+    "block": {
+      "cases": 2,
+      "original_pass": 0,
+      "all_stages_pass": 0
+    }
+  },
+  "results": {
+    "plate-01": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "plate-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "bracket-01": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "bracket-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "flange-01": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "flange-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "shaft-01": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "shaft-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "block-01": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    },
+    "block-02": {
+      "original": [
+        "missing_step"
+      ],
+      "edit-01": [
+        "missing_step"
+      ],
+      "edit-02": [
+        "missing_step"
+      ]
+    }
+  }
+}

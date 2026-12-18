@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 89.0
+width = 51.0
+height = 30.0
+step_depth = 28.0
+step_height = 4.5
+
+result = cq.Workplane(cq.Plane("top"))
+result.moveTo(0, 0, height)
+result.val(cq.Box(0, 0, length, width, height))
+result.val(cq.Box(length - step_depth, 0, height - step_height, width, step_height))
+result = result.val()

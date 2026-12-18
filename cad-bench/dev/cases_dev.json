@@ -1,0 +1,580 @@
+[
+ {
+  "id": "dev-seen-plate-01",
+  "family": "plate",
+  "group": "plate",
+  "tier": "seen",
+  "prompt": "Please model a mounting plate. It lies in positive X from the origin end X=0, is 120 mm long, 60 mm wide about the Y=0 centre plane and 11 mm thick above Z=0. Two holes, each 11.5 mm across, pass vertically through it on the middle line, 8.5 mm from the two short ends respectively.",
+  "parameters": {
+   "length": 120,
+   "width": 60,
+   "thickness": 11,
+   "hole": 11.5,
+   "inset": 8.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   116,
+   138
+  ]
+ },
+ {
+  "id": "dev-seen-plate-02",
+  "family": "plate",
+  "group": "plate",
+  "tier": "seen",
+  "prompt": "Please model a mounting plate. It lies in positive X from the origin end X=0, is 90 mm long, 27 mm wide about the Y=0 centre plane and 12 mm thick above Z=0. Two holes, each 10 mm across, pass vertically through it on the middle line, 22 mm from the two short ends respectively.",
+  "parameters": {
+   "length": 90,
+   "width": 27,
+   "thickness": 12,
+   "hole": 10,
+   "inset": 22
+  },
+  "edit_parameter": "length",
+  "edits": [
+   78,
+   103
+  ]
+ },
+ {
+  "id": "dev-seen-bracket-01",
+  "family": "bracket",
+  "group": "bracket",
+  "tier": "seen",
+  "prompt": "Design an angle bracket that begins at the origin. All of the part lies in the positive X, Y and Z directions from the origin. Its flat leg is 55 mm in the X direction, its width in Y is 29 mm, and the wall rising at X=0 finishes 90 mm above Z=0. Each leg has a 7 mm section. Through that wall, along X, goes a 6 mm hole on the width centre, its axis 9.5 mm beneath the top of the wall.",
+  "parameters": {
+   "foot": 55,
+   "width": 29,
+   "thickness": 7,
+   "height": 90,
+   "hole": 6,
+   "inset": 9.5
+  },
+  "edit_parameter": "height",
+  "edits": [
+   86,
+   99
+  ]
+ },
+ {
+  "id": "dev-seen-bracket-02",
+  "family": "bracket",
+  "group": "bracket",
+  "tier": "seen",
+  "prompt": "Design an angle bracket that begins at the origin. All of the part lies in the positive X, Y and Z directions from the origin. Its flat leg is 37 mm in the X direction, its width in Y is 22 mm, and the wall rising at X=0 finishes 50 mm above Z=0. Each leg has a 6 mm section. Through that wall, along X, goes a 8 mm hole on the width centre, its axis 10.5 mm beneath the top of the wall.",
+  "parameters": {
+   "foot": 37,
+   "width": 22,
+   "thickness": 6,
+   "height": 50,
+   "hole": 8,
+   "inset": 10.5
+  },
+  "edit_parameter": "height",
+  "edits": [
+   44,
+   67
+  ]
+ },
+ {
+  "id": "dev-seen-flange-01",
+  "family": "flange",
+  "group": "flange",
+  "tier": "seen",
+  "prompt": "A circular flange is wanted, axis along Z, seated on Z=0: 13 mm thick, 123 mm across, with a 34 mm centre bore passing through. Around it are four 9.5 mm through-holes on the X and Y axes, one in each direction, each axis 15 mm in from the rim.",
+  "parameters": {
+   "outer": 123,
+   "thickness": 13,
+   "bore": 34,
+   "bolt": 9.5,
+   "inset": 15
+  },
+  "edit_parameter": "outer",
+  "edits": [
+   112,
+   129
+  ]
+ },
+ {
+  "id": "dev-seen-flange-02",
+  "family": "flange",
+  "group": "flange",
+  "tier": "seen",
+  "prompt": "A circular flange is wanted, axis along Z, seated on Z=0: 12 mm thick, 150 mm across, with a 11 mm centre bore passing through. Around it are four 8 mm through-holes on the X and Y axes, one in each direction, each axis 13.5 mm in from the rim.",
+  "parameters": {
+   "outer": 150,
+   "thickness": 12,
+   "bore": 11,
+   "bolt": 8,
+   "inset": 13.5
+  },
+  "edit_parameter": "outer",
+  "edits": [
+   141,
+   168
+  ]
+ },
+ {
+  "id": "dev-seen-shaft-01",
+  "family": "shaft",
+  "group": "shaft",
+  "tier": "seen",
+  "prompt": "I want a one-piece pin with two diameters, axis on Z, base at Z=0, 57 mm tall in total. The bottom 30 percent of that height measures 33 mm across; the rest above the sharp step measures 9 mm across.",
+  "parameters": {
+   "length": 57,
+   "major": 33,
+   "minor": 9,
+   "ratio": 0.3
+  },
+  "edit_parameter": "length",
+  "edits": [
+   46,
+   63
+  ]
+ },
+ {
+  "id": "dev-seen-shaft-02",
+  "family": "shaft",
+  "group": "shaft",
+  "tier": "seen",
+  "prompt": "I want a one-piece pin with two diameters, axis on Z, base at Z=0, 83 mm tall in total. The bottom 50 percent of that height measures 24 mm across; the rest above the sharp step measures 8 mm across.",
+  "parameters": {
+   "length": 83,
+   "major": 24,
+   "minor": 8,
+   "ratio": 0.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   73,
+   97
+  ]
+ },
+ {
+  "id": "dev-seen-block-01",
+  "family": "block",
+  "group": "block",
+  "tier": "seen",
+  "prompt": "Please make a cuboid from the origin, 78 mm in X, 77 mm in Y and 18 mm in Z. All of the part lies in the positive X, Y and Z directions from the origin. In the middle of its top, sink one flat-bottomed rectangular recess 11.5 mm deep that measures 33 mm along X and 17 mm along Y, with sharp corners.",
+  "parameters": {
+   "length": 78,
+   "width": 77,
+   "height": 18,
+   "pocket_x": 33,
+   "pocket_y": 17,
+   "depth": 11.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   74,
+   95
+  ]
+ },
+ {
+  "id": "dev-seen-block-02",
+  "family": "block",
+  "group": "block",
+  "tier": "seen",
+  "prompt": "Please make a cuboid from the origin, 119 mm in X, 65 mm in Y and 24 mm in Z. All of the part lies in the positive X, Y and Z directions from the origin. In the middle of its top, sink one flat-bottomed rectangular recess 8.5 mm deep that measures 17 mm along X and 8 mm along Y, with sharp corners.",
+  "parameters": {
+   "length": 119,
+   "width": 65,
+   "height": 24,
+   "pocket_x": 17,
+   "pocket_y": 8,
+   "depth": 8.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   108,
+   130
+  ]
+ },
+ {
+  "id": "dev-seen-plate_slot-01",
+  "family": "plate",
+  "group": "plate_slot",
+  "tier": "seen",
+  "prompt": "A flat plate is needed with its lower corner at the origin, 143 mm along X by 66 mm along Y, 7 mm thick. Open a single obround slot through it at its middle, running lengthwise in X; end to end it is 59 mm and across it is 15 mm.",
+  "parameters": {
+   "length": 143,
+   "width": 66,
+   "thickness": 7,
+   "slot_length": 59,
+   "slot_width": 15
+  },
+  "edit_parameter": "length",
+  "edits": [
+   133,
+   158
+  ]
+ },
+ {
+  "id": "dev-seen-plate_slot-02",
+  "family": "plate",
+  "group": "plate_slot",
+  "tier": "seen",
+  "prompt": "A flat plate is needed with its lower corner at the origin, 133 mm along X by 69 mm along Y, 3 mm thick. Open a single obround slot through it at its middle, running lengthwise in X; end to end it is 53 mm and across it is 7 mm.",
+  "parameters": {
+   "length": 133,
+   "width": 69,
+   "thickness": 3,
+   "slot_length": 53,
+   "slot_width": 7
+  },
+  "edit_parameter": "length",
+  "edits": [
+   125,
+   146
+  ]
+ },
+ {
+  "id": "dev-seen-bracket_upright_slot-01",
+  "family": "bracket",
+  "group": "bracket_upright_slot",
+  "tier": "seen",
+  "prompt": "Design an angle support from the origin. All of the part lies in the positive X, Y and Z directions from the origin. It has a 63 mm base leg in X, 59 mm width in Y, a wall at X=0 reaching Z=68 mm, and 10 mm material in both legs. Pierce the wall with one sideways obround slot that runs in Y, 36 mm end to end and 10.5 mm across, on the width centre, with its middle 15 mm beneath the wall top.",
+  "parameters": {
+   "foot": 63,
+   "width": 59,
+   "thickness": 10,
+   "height": 68,
+   "slot_length": 36,
+   "slot_width": 10.5,
+   "inset": 15
+  },
+  "edit_parameter": "height",
+  "edits": [
+   60,
+   75
+  ]
+ },
+ {
+  "id": "dev-seen-bracket_upright_slot-02",
+  "family": "bracket",
+  "group": "bracket_upright_slot",
+  "tier": "seen",
+  "prompt": "Design an angle support from the origin. All of the part lies in the positive X, Y and Z directions from the origin. It has a 62 mm base leg in X, 53 mm width in Y, a wall at X=0 reaching Z=81 mm, and 5 mm material in both legs. Pierce the wall with one sideways obround slot that runs in Y, 25 mm end to end and 5.5 mm across, on the width centre, with its middle 10.5 mm beneath the wall top.",
+  "parameters": {
+   "foot": 62,
+   "width": 53,
+   "thickness": 5,
+   "height": 81,
+   "slot_length": 25,
+   "slot_width": 5.5,
+   "inset": 10.5
+  },
+  "edit_parameter": "height",
+  "edits": [
+   69,
+   99
+  ]
+ },
+ {
+  "id": "dev-seen-flange_six_bolts-01",
+  "family": "flange",
+  "group": "flange_six_bolts",
+  "tier": "seen",
+  "prompt": "A circular flange is wanted on the Z axis, seated on Z=0: 9 mm thick, 159 mm across, with a 30 mm bore through its centre. Put six 11 mm through-holes on one bolt circle, evenly spaced with one on the +X axis, each axis 17.5 mm in from the rim.",
+  "parameters": {
+   "outer": 159,
+   "thickness": 9,
+   "bore": 30,
+   "hole": 11,
+   "inset": 17.5
+  },
+  "edit_parameter": "outer",
+  "edits": [
+   150,
+   168
+  ]
+ },
+ {
+  "id": "dev-seen-flange_six_bolts-02",
+  "family": "flange",
+  "group": "flange_six_bolts",
+  "tier": "seen",
+  "prompt": "A circular flange is wanted on the Z axis, seated on Z=0: 6 mm thick, 100 mm across, with a 32 mm bore through its centre. Put six 3.5 mm through-holes on one bolt circle, evenly spaced with one on the +X axis, each axis 17.5 mm in from the rim.",
+  "parameters": {
+   "outer": 100,
+   "thickness": 6,
+   "bore": 32,
+   "hole": 3.5,
+   "inset": 17.5
+  },
+  "edit_parameter": "outer",
+  "edits": [
+   88,
+   109
+  ]
+ },
+ {
+  "id": "dev-seen-block_pocket_pair-01",
+  "family": "block",
+  "group": "block_pocket_pair",
+  "tier": "seen",
+  "prompt": "Please make a cuboid from the origin, 140 mm in X, 78 mm in Y and 23 mm in Z. All of the part lies in the positive X, Y and Z directions from the origin. Then sink two equal sharp-cornered recesses into its top, each 26 mm along X by 19 mm along Y and 11 mm deep. Both sit midway across Y; along X their middles are a quarter and three quarters of the way from the origin end.",
+  "parameters": {
+   "length": 140,
+   "width": 78,
+   "height": 23,
+   "pocket_x": 26,
+   "pocket_y": 19,
+   "depth": 11
+  },
+  "edit_parameter": "length",
+  "edits": [
+   135,
+   158
+  ]
+ },
+ {
+  "id": "dev-seen-block_pocket_pair-02",
+  "family": "block",
+  "group": "block_pocket_pair",
+  "tier": "seen",
+  "prompt": "Please make a cuboid from the origin, 143 mm in X, 47 mm in Y and 26 mm in Z. All of the part lies in the positive X, Y and Z directions from the origin. Then sink two equal sharp-cornered recesses into its top, each 37 mm along X by 17 mm along Y and 11 mm deep. Both sit midway across Y; along X their middles are a quarter and three quarters of the way from the origin end.",
+  "parameters": {
+   "length": 143,
+   "width": 47,
+   "height": 26,
+   "pocket_x": 37,
+   "pocket_y": 17,
+   "depth": 11
+  },
+  "edit_parameter": "length",
+  "edits": [
+   138,
+   149
+  ]
+ },
+ {
+  "id": "dev-unseen-shaft_three_steps-01",
+  "family": "shaft",
+  "group": "shaft_three_steps",
+  "tier": "unseen",
+  "prompt": "I want a one-piece stepped pin, axis on Z, base at Z=0, 123 mm tall. Going upward, it measures 51 mm across for 45 percent of the height, then 16 mm across for 30 percent, then 13 mm across for the final 25 percent, with sharp steps.",
+  "parameters": {
+   "length": 123,
+   "major": 51,
+   "middle": 16,
+   "minor": 13
+  },
+  "edit_parameter": "length",
+  "edits": [
+   114,
+   130
+  ]
+ },
+ {
+  "id": "dev-unseen-shaft_three_steps-02",
+  "family": "shaft",
+  "group": "shaft_three_steps",
+  "tier": "unseen",
+  "prompt": "I want a one-piece stepped pin, axis on Z, base at Z=0, 102 mm tall. Going upward, it measures 38 mm across for 45 percent of the height, then 28 mm across for 30 percent, then 9 mm across for the final 25 percent, with sharp steps.",
+  "parameters": {
+   "length": 102,
+   "major": 38,
+   "middle": 28,
+   "minor": 9
+  },
+  "edit_parameter": "length",
+  "edits": [
+   93,
+   112
+  ]
+ },
+ {
+  "id": "dev-unseen-plate_corner_holes-01",
+  "family": "plate",
+  "group": "plate_corner_holes",
+  "tier": "unseen",
+  "prompt": "Make a rectangular plate from the origin into positive axes, 146 mm along X, 62 mm along Y and 7 mm thick. Drill four 4.5 mm through-holes, one near each corner, each centre 14.5 mm in from both of the nearest edges.",
+  "parameters": {
+   "length": 146,
+   "width": 62,
+   "thickness": 7,
+   "hole": 4.5,
+   "inset": 14.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   140,
+   158
+  ]
+ },
+ {
+  "id": "dev-unseen-plate_corner_holes-02",
+  "family": "plate",
+  "group": "plate_corner_holes",
+  "tier": "unseen",
+  "prompt": "Make a rectangular plate from the origin into positive axes, 115 mm along X, 86 mm along Y and 4 mm thick. Drill four 5.5 mm through-holes, one near each corner, each centre 16 mm in from both of the nearest edges.",
+  "parameters": {
+   "length": 115,
+   "width": 86,
+   "thickness": 4,
+   "hole": 5.5,
+   "inset": 16
+  },
+  "edit_parameter": "length",
+  "edits": [
+   105,
+   130
+  ]
+ },
+ {
+  "id": "dev-unseen-bracket_twin_holes-01",
+  "family": "bracket",
+  "group": "bracket_twin_holes",
+  "tier": "unseen",
+  "prompt": "Build a square L bracket from the origin: the foot is 61 mm along X and 76 mm along Y, the upright at X=0 reaches Z=55 mm, and both legs are 6 mm thick. All of the part lies in the positive X, Y and Z directions from the origin. Drill two 8.5 mm holes through the upright along X. Both centres are 14.5 mm below the top, and each is 13 mm in from its nearest side face in Y.",
+  "parameters": {
+   "foot": 61,
+   "width": 76,
+   "thickness": 6,
+   "height": 55,
+   "hole": 8.5,
+   "inset": 14.5,
+   "side": 13
+  },
+  "edit_parameter": "height",
+  "edits": [
+   50,
+   67
+  ]
+ },
+ {
+  "id": "dev-unseen-bracket_twin_holes-02",
+  "family": "bracket",
+  "group": "bracket_twin_holes",
+  "tier": "unseen",
+  "prompt": "Build a square L bracket from the origin: the foot is 67 mm along X and 54 mm along Y, the upright at X=0 reaches Z=79 mm, and both legs are 3 mm thick. All of the part lies in the positive X, Y and Z directions from the origin. Drill two 7 mm holes through the upright along X. Both centres are 15.5 mm below the top, and each is 12 mm in from its nearest side face in Y.",
+  "parameters": {
+   "foot": 67,
+   "width": 54,
+   "thickness": 3,
+   "height": 79,
+   "hole": 7,
+   "inset": 15.5,
+   "side": 12
+  },
+  "edit_parameter": "height",
+  "edits": [
+   72,
+   88
+  ]
+ },
+ {
+  "id": "dev-unseen-flange_raised_hub-01",
+  "family": "flange",
+  "group": "flange_raised_hub",
+  "tier": "unseen",
+  "prompt": "Make a flange on the Z axis with its bottom at Z=0. The disc is 94 mm in diameter and 13 mm thick. A concentric round hub 54 mm in diameter rises a further 7 mm from the top of the disc. A 24 mm bore goes through the hub and the disc.",
+  "parameters": {
+   "outer": 94,
+   "thickness": 13,
+   "hub": 54,
+   "hub_height": 7,
+   "bore": 24
+  },
+  "edit_parameter": "outer",
+  "edits": [
+   88,
+   111
+  ]
+ },
+ {
+  "id": "dev-unseen-flange_raised_hub-02",
+  "family": "flange",
+  "group": "flange_raised_hub",
+  "tier": "unseen",
+  "prompt": "Make a flange on the Z axis with its bottom at Z=0. The disc is 124 mm in diameter and 13 mm thick. A concentric round hub 39 mm in diameter rises a further 18 mm from the top of the disc. A 25 mm bore goes through the hub and the disc.",
+  "parameters": {
+   "outer": 124,
+   "thickness": 13,
+   "hub": 39,
+   "hub_height": 18,
+   "bore": 25
+  },
+  "edit_parameter": "outer",
+  "edits": [
+   118,
+   134
+  ]
+ },
+ {
+  "id": "dev-unseen-shaft_mid_collar-01",
+  "family": "shaft",
+  "group": "shaft_mid_collar",
+  "tier": "unseen",
+  "prompt": "Turn a solid shaft on the Z axis from Z=0, 117 mm long and 16 mm in diameter, with one square-shouldered collar 32 mm in diameter and 8 mm wide along Z, centred at half the shaft length.",
+  "parameters": {
+   "length": 117,
+   "diameter": 16,
+   "collar": 32,
+   "collar_width": 8
+  },
+  "edit_parameter": "length",
+  "edits": [
+   110,
+   130
+  ]
+ },
+ {
+  "id": "dev-unseen-shaft_mid_collar-02",
+  "family": "shaft",
+  "group": "shaft_mid_collar",
+  "tier": "unseen",
+  "prompt": "Turn a solid shaft on the Z axis from Z=0, 176 mm long and 27 mm in diameter, with one square-shouldered collar 43 mm in diameter and 13 mm wide along Z, centred at half the shaft length.",
+  "parameters": {
+   "length": 176,
+   "diameter": 27,
+   "collar": 43,
+   "collar_width": 13
+  },
+  "edit_parameter": "length",
+  "edits": [
+   166,
+   183
+  ]
+ },
+ {
+  "id": "dev-unseen-block_end_step-01",
+  "family": "block",
+  "group": "block_end_step",
+  "tier": "unseen",
+  "prompt": "Start with a block from the origin, 89 mm along X, 51 mm along Y and 30 mm along Z. All of the part lies in the positive X, Y and Z directions from the origin. Cut a square step into the top at the far X end, across the full width: it extends 28 mm back from that end and 4.5 mm down from the top.",
+  "parameters": {
+   "length": 89,
+   "width": 51,
+   "height": 30,
+   "step_length": 28,
+   "step_depth": 4.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   81,
+   96
+  ]
+ },
+ {
+  "id": "dev-unseen-block_end_step-02",
+  "family": "block",
+  "group": "block_end_step",
+  "tier": "unseen",
+  "prompt": "Start with a block from the origin, 128 mm along X, 39 mm along Y and 37 mm along Z. All of the part lies in the positive X, Y and Z directions from the origin. Cut a square step into the top at the far X end, across the full width: it extends 19 mm back from that end and 5.5 mm down from the top.",
+  "parameters": {
+   "length": 128,
+   "width": 39,
+   "height": 37,
+   "step_length": 19,
+   "step_depth": 5.5
+  },
+  "edit_parameter": "length",
+  "edits": [
+   118,
+   141
+  ]
+ }
+]

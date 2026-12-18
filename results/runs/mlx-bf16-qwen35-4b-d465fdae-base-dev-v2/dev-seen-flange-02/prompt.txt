@@ -1,0 +1,15 @@
+<|im_start|>user
+A circular flange is wanted, axis along Z, seated on Z=0: 12 mm thick, 150 mm across, with a 11 mm centre bore passing through. Around it are four 8 mm through-holes on the X and Y axes, one in each direction, each axis 13.5 mm in from the rim.
+
+Return one complete Python program using CadQuery. Declare `outer` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

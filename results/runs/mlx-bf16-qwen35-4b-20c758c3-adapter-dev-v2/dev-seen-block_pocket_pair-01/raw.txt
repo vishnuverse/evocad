@@ -1,0 +1,17 @@
+import cadquery as cq
+import math
+
+length = 140
+width = 78
+height = 23
+recess_x = 26
+recess_y = 19
+depth = 11
+
+stock = cq.Workplane("XY").box(length, width, height, centered=False)
+
+result = stock
+for fraction in (0.25, 0.75):
+    center = (length * fraction, width / 2, height - depth)
+    cutter = cq.Workplane("XY", origin=center).rect(recess_x, recess_y).extrude(depth)
+    result = result.cut(cutter)

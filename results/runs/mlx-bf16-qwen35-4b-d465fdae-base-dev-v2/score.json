@@ -1,0 +1,351 @@
+{
+ "case_sha256": "15359405e72bae7da840d22f10df4cd1418ecf5697e66185856a5c3541633892",
+ "development_set": true,
+ "seen": {
+  "cases": 18,
+  "original_pass": 0,
+  "all_stages_pass": 0,
+  "stages_pass": 0
+ },
+ "unseen": {
+  "cases": 12,
+  "original_pass": 0,
+  "all_stages_pass": 0,
+  "stages_pass": 0
+ },
+ "results": {
+  "dev-seen-plate-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-plate-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-bracket-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-bracket-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-flange-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-flange-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-shaft-01": {
+   "original": [
+    "placed_bounds",
+    "feature_probes:2/4"
+   ],
+   "edit-01": [
+    "placed_bounds",
+    "feature_probes:2/4"
+   ],
+   "edit-02": [
+    "placed_bounds",
+    "feature_probes:2/4"
+   ]
+  },
+  "dev-seen-shaft-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-block-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-block-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-plate_slot-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-plate_slot-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-bracket_upright_slot-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-bracket_upright_slot-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-flange_six_bolts-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-flange_six_bolts-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-block_pocket_pair-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-seen-block_pocket_pair-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-shaft_three_steps-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-shaft_three_steps-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-plate_corner_holes-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-plate_corner_holes-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-bracket_twin_holes-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-bracket_twin_holes-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-flange_raised_hub-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-flange_raised_hub-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-shaft_mid_collar-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-shaft_mid_collar-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-block_end_step-01": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  },
+  "dev-unseen-block_end_step-02": {
+   "original": [
+    "missing_step"
+   ],
+   "edit-01": [
+    "missing_step"
+   ],
+   "edit-02": [
+    "missing_step"
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-unseen-shaft_three_steps-02",
+  "wall_seconds": 11.182,
+  "first_token_seconds": 0.575,
+  "peak_mlx_bytes": 8778039736,
+  "prompt_tokens": 240,
+  "generation_tokens": 162,
+  "finish_reason": "stop",
+  "inference_error": null
+}

@@ -1,0 +1,13 @@
+import cadquery as cq
+
+length = 90.0
+d_small = 16.0
+d_large = 24.0
+h_small = length * 0.4
+h_large = length * 0.6
+
+result = cq.Workplane("bottom")
+result.moveTo(0, 0)
+result.cylinder(d_large, h_large)
+result.cylinder(d_small, h_small, center=(0, 0), axis=cq.Vector(0, 0, h_large))
+result = result.val()

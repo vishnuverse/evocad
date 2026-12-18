@@ -1,0 +1,10 @@
+{
+  "case_id": "bracket-01",
+  "wall_seconds": 273.408,
+  "first_token_seconds": 0.701,
+  "peak_mlx_bytes": 8778075754,
+  "prompt_tokens": 263,
+  "generation_tokens": 4096,
+  "finish_reason": "length",
+  "inference_error": null
+}

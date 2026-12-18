@@ -1,0 +1,9 @@
+import cadquery as cq
+length = 57.0
+bottom_dia = 33.0
+top_dia = 9.0
+bottom_h = length * 0.3
+top_h = length - bottom_h
+cyl_bottom = cq.Workplane("bottom").circle(bottom_dia/2).extrude(bottom_h)
+cyl_top = cq.Workplane("top").circle(top_dia/2).extrude(top_h)
+result = cyl_bottom.union(cyl_top)

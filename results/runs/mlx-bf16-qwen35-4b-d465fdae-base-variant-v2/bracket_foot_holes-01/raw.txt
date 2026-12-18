@@ -1,0 +1,17 @@
+import cadquery as cq
+foot = 77.0
+upright_h = 64.0
+leg_thick = 7.0
+hole_dia = 10.0
+hole_dist = 12.0
+foot_w = 48.0
+foot_x = foot - hole_dist
+hole_y1 = foot_w / 4
+hole_y2 = 3 * foot_w / 4
+upright = cq.Workplane((0, 0, 0)).box(0, upright_h, foot_thick)
+foot_solid = cq.Workplane((foot_x, 0, 0)).box(foot, foot_w, foot_thick)
+foot_solid = foot_solid.cut(cq.Workplane((foot_x, hole_y1, 0)).circle(hole_dia/2).extrude(-hole_dia/2))
+foot_solid = foot_solid.cut(cq.Workplane((foot_x, hole_y2, 0)).circle(hole_dia/2).extrude(-hole_dia/2))
+result = cq.Assembly()
+result.add(upright, name="upright")
+result.add(foot_solid, name="foot", pos=(foot_x, 0, 0))

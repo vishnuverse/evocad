@@ -1,0 +1,18 @@
+import cadquery as cq
+import math
+
+length = 102
+major = 38
+minor = 28
+tip = 9
+ratio1 = 0.45
+ratio2 = 0.30
+ratio3 = 0.25
+
+shoulder1_z = length * ratio1
+shoulder2_z = length * (ratio1 + ratio2)
+
+shoulder1 = cq.Workplane("XY").circle(major / 2).extrude(shoulder1_z)
+shoulder2 = cq.Workplane("XY", origin=(0, 0, shoulder1_z)).circle(minor / 2).extrude(shoulder2_z - shoulder1_z)
+tip = cq.Workplane("XY", origin=(0, 0, shoulder2_z)).circle(tip / 2).extrude(length - shoulder2_z)
+result = shoulder1.union(shoulder2).union(tip)

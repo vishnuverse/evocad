@@ -1,0 +1,15 @@
+<|im_start|>user
+Please model a mounting plate. It lies in positive X from the origin end X=0, is 90 mm long, 27 mm wide about the Y=0 centre plane and 12 mm thick above Z=0. Two holes, each 10 mm across, pass vertically through it on the middle line, 22 mm from the two short ends respectively.
+
+Return one complete Python program using CadQuery. Declare `length` as a top-level numeric literal in millimetres and derive dependent dimensions from it. Assign the final solid or Workplane to `result`. Do not export files or include explanations.
+
+API constraints (CadQuery 2.7):
+- Plane name strings accepted by cq.Workplane(): "XY", "YZ", "ZX", "XZ", "YX", "ZY", "front", "back", "left", "right", "top", "bottom".
+- Import only cadquery; no other third-party imports.
+- Output bare Python only: no markdown code fence, and no prose before or after the program.
+- Keep the program under 80 lines.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

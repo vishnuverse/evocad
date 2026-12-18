@@ -1,0 +1,16 @@
+import cadquery as cq
+
+foot = 67
+width = 54
+thickness = 3
+height = 79
+hole = 7
+inset = 15.5
+spacing = 12
+
+foot_solid = cq.Workplane("XY").box(foot, width, thickness, centered=False)
+upright = cq.Workplane("XY").box(thickness, width, height, centered=False)
+stock = foot_solid.union(upright)
+
+plane = cq.Workplane("YZ", origin=(0, width / 2, height - inset))
+result = stock.cut(plane.circle(hole / 2).extrude(thickness))

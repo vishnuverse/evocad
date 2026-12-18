@@ -1,0 +1,10 @@
+{
+  "case_id": "dev-seen-flange_six_bolts-01",
+  "wall_seconds": 70.083,
+  "first_token_seconds": 0.575,
+  "peak_mlx_bytes": 8749351378,
+  "prompt_tokens": 244,
+  "generation_tokens": 1031,
+  "finish_reason": "stop",
+  "inference_error": null
+}
